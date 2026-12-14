@@ -124,6 +124,25 @@ export const Footer: React.FC<FooterProps> = () => {
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-[#3dabab] shrink-0" />
                 <a
+                  href="tel:+919073791390"
+                  className="font-bold text-stone-900 dark:text-white hover:text-[#3dabab] transition-colors"
+                >
+                  +91 90737 91390
+                </a>
+                <a
+                  href="https://wa.me/919073791390"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-800 dark:text-emerald-200 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-200 dark:border-emerald-800 hover:bg-emerald-100 transition-colors ml-1"
+                >
+                  <MessageCircle className="w-3 h-3 text-emerald-600 dark:text-emerald-400" />
+                  WhatsApp
+                </a>
+              </div>
+
+              <div className="flex items-center gap-2">
+                <Phone className="w-4 h-4 text-[#3dabab] shrink-0" />
+                <a
                   href="tel:+919830064596"
                   className="font-bold text-stone-900 dark:text-white hover:text-[#3dabab] transition-colors"
                 >

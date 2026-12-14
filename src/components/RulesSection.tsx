@@ -459,7 +459,7 @@ export const RulesSection: React.FC<RulesSectionProps> = ({
             <div>
               <p className="font-semibold text-stone-900 dark:text-white">Direct Leadership Contacts for Confidential Matters:</p>
               <p className="text-stone-500 dark:text-stone-400">
-                Mrs. Sreela Mitra (Founder, Director) · Ms. Vishakha Agarwal (Partner) · <a href="mailto:speaksmart.communication@gmail.com" className="text-[#3dabab] underline">speaksmart.communication@gmail.com</a> · <a href="tel:+919830064596" className="text-stone-700 dark:text-stone-300 font-bold">+91 98300 64596</a>
+                Mrs. Sreela Mitra (Founder, Director) · Ms. Vishakha Agarwal (Partner) · <a href="mailto:speaksmart.communication@gmail.com" className="text-[#3dabab] underline">speaksmart.communication@gmail.com</a> · <a href="tel:+919073791390" className="text-stone-700 dark:text-stone-300 font-bold hover:text-[#3dabab]">+91 90737 91390</a> · <a href="tel:+919830064596" className="text-stone-700 dark:text-stone-300 font-bold hover:text-[#3dabab]">+91 98300 64596</a>
               </p>
             </div>
             <a

@@ -159,13 +159,12 @@ export const NoticeBoard: React.FC<NoticeBoardProps> = ({
                 <ExternalLink className="w-3.5 h-3.5" />
               </a>
               <a
-                href="https://forms.gle/amSFYJ7xTY1oi97u8"
+                href="https://wa.me/919073791390"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-5 py-2.5 rounded-md text-xs font-bold text-[#1f5e5e] dark:text-[#4fd1d1] bg-[#ebf7f7] dark:bg-[#0d272b] hover:bg-[#dcf2f2] dark:hover:bg-[#13363b] border border-[#3dabab]/30 transition-colors cursor-pointer inline-flex items-center gap-1.5"
+                className="px-5 py-2.5 rounded-md text-xs font-bold text-stone-700 dark:text-stone-200 bg-white dark:bg-stone-900 hover:bg-stone-50 dark:hover:bg-stone-800 border border-stone-300 dark:border-stone-700 transition-colors cursor-pointer"
               >
-                <span>Book Diagnostic Speech Evaluation</span>
-                <ExternalLink className="w-3.5 h-3.5" />
+                Contact (+91 90737 91390)
               </a>
               <a
                 href="https://wa.me/919830064596"
@@ -173,7 +172,7 @@ export const NoticeBoard: React.FC<NoticeBoardProps> = ({
                 rel="noopener noreferrer"
                 className="px-5 py-2.5 rounded-md text-xs font-bold text-stone-700 dark:text-stone-200 bg-white dark:bg-stone-900 hover:bg-stone-50 dark:hover:bg-stone-800 border border-stone-300 dark:border-stone-700 transition-colors cursor-pointer"
               >
-                Contact Administration (+91 98300 64596)
+                Contact (+91 98300 64596)
               </a>
             </div>
           </div>

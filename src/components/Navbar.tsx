@@ -428,24 +428,46 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <ExternalLink className="w-4 h-4" />
               </a>
 
-              <div className="grid grid-cols-2 gap-2 text-xs">
-                <a
-                  href="https://wa.me/919830064596"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-1.5 p-2.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/60 font-bold hover:bg-emerald-100 dark:hover:bg-emerald-900/50 transition-colors"
-                >
-                  <MessageCircle className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
-                  <span>WhatsApp</span>
-                </a>
+              <div className="space-y-2 text-xs">
+                <div className="grid grid-cols-2 gap-2">
+                  <a
+                    href="https://wa.me/919073791390"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-center gap-1.5 p-2.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/60 font-bold hover:bg-emerald-100 dark:hover:bg-emerald-900/50 transition-colors"
+                  >
+                    <MessageCircle className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
+                    <span>WhatsApp</span>
+                  </a>
 
-                <a
-                  href="tel:+919830064596"
-                  className="flex items-center justify-center gap-1.5 p-2.5 rounded-lg bg-white dark:bg-stone-800 text-stone-800 dark:text-stone-200 border border-stone-300 dark:border-stone-700 font-bold hover:bg-stone-100 dark:hover:bg-stone-750 transition-colors"
-                >
-                  <Phone className="w-4 h-4 text-[#3dabab] shrink-0" />
-                  <span>Call Us</span>
-                </a>
+                  <a
+                    href="tel:+919073791390"
+                    className="flex items-center justify-center gap-1.5 p-2.5 rounded-lg bg-white dark:bg-stone-800 text-stone-800 dark:text-stone-200 border border-stone-300 dark:border-stone-700 font-bold hover:bg-stone-100 dark:hover:bg-stone-750 transition-colors"
+                  >
+                    <Phone className="w-3.5 h-3.5 text-[#3dabab] shrink-0" />
+                    <span>+91 90737 91390</span>
+                  </a>
+                </div>
+
+                <div className="grid grid-cols-2 gap-2">
+                  <a
+                    href="https://wa.me/919830064596"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-center gap-1.5 p-2.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/60 font-bold hover:bg-emerald-100 dark:hover:bg-emerald-900/50 transition-colors"
+                  >
+                    <MessageCircle className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
+                    <span>WhatsApp</span>
+                  </a>
+
+                  <a
+                    href="tel:+919830064596"
+                    className="flex items-center justify-center gap-1.5 p-2.5 rounded-lg bg-white dark:bg-stone-800 text-stone-800 dark:text-stone-200 border border-stone-300 dark:border-stone-700 font-bold hover:bg-stone-100 dark:hover:bg-stone-750 transition-colors"
+                  >
+                    <Phone className="w-3.5 h-3.5 text-[#3dabab] shrink-0" />
+                    <span>+91 98300 64596</span>
+                  </a>
+                </div>
               </div>
 
               <div className="text-[11px] text-stone-500 dark:text-stone-400 text-center flex items-center justify-center gap-1">

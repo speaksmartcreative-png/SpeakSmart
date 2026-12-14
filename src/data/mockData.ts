@@ -667,8 +667,10 @@ export const INSTITUTE_DETAILS = {
   mapsUrl: 'https://maps.app.goo.gl/Uxyx9HLjUbGjjZCSA?g_st=ac',
   email: 'speaksmart.communication@gmail.com',
   secondaryEmail: 'speaksmartcreative@gmail.com',
-  phone: '+919830064596',
-  phoneDisplay: '+91 98300 64596',
+  phone: '+919073791390',
+  phoneDisplay: '+91 90737 91390',
+  secondaryPhone: '+919830064596',
+  secondaryPhoneDisplay: '+91 98300 64596',
   logoUrl: '/assets/aistudio/SpeakSmart_Logo_-_2_-_Edited_93b5e3a3.png',
   letterheadUrl: '/assets/aistudio/updated_letter_head_79a772bb.jpeg',
   leadership: {
