@@ -30,14 +30,14 @@ export const Hero: React.FC<HeroProps> = ({
   const [activeStarIdx, setActiveStarIdx] = useState(0);
   const [previewImage, setPreviewImage] = useState<{ src: string; caption: string } | null>(null);
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-[#edf8f9]/90 via-[#f6fbfc]/80 to-[#e6f4f6]/90 dark:from-[#061517]/90 dark:via-[#092226]/85 dark:to-[#07171a]/95 text-stone-900 dark:text-stone-100 py-12 md:py-20 lg:py-24 border-b border-stone-200/80 dark:border-stone-800 transition-colors duration-200">
+    <section className="relative overflow-hidden bg-gradient-to-br from-[#f4fbfb]/90 via-[#ffffff]/95 to-[#ebf7f7]/90 dark:from-[#061517]/95 dark:via-[#081c20]/90 dark:to-[#051316]/95 text-stone-900 dark:text-stone-100 py-12 md:py-20 lg:py-24 border-b border-stone-200/80 dark:border-stone-800 transition-colors duration-200">
       {/* Dynamic Stage Light Auroras */}
-      <div className="absolute top-0 right-1/4 w-[36rem] h-[36rem] bg-gradient-to-br from-[#3dabab]/25 via-teal-300/15 to-transparent rounded-full blur-3xl pointer-events-none animate-aurora" />
-      <div className="absolute bottom-0 left-10 w-[30rem] h-[30rem] bg-gradient-to-tr from-teal-400/20 via-cyan-300/10 to-transparent dark:from-teal-600/15 dark:via-cyan-900/10 rounded-full blur-3xl pointer-events-none animate-aurora" style={{ animationDelay: '-6s' }} />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[44rem] h-[44rem] bg-gradient-to-tr from-[#3dabab]/12 via-cyan-200/10 to-transparent rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-0 right-1/4 w-[36rem] h-[36rem] bg-gradient-to-br from-[#3dabab]/25 via-teal-300/15 to-transparent dark:from-[#3dabab]/20 dark:via-teal-800/10 rounded-full blur-3xl pointer-events-none animate-aurora" />
+      <div className="absolute bottom-0 left-10 w-[30rem] h-[30rem] bg-gradient-to-tr from-cyan-400/20 via-[#3dabab]/15 to-transparent dark:from-cyan-700/15 dark:via-[#1f5e5e]/15 rounded-full blur-3xl pointer-events-none animate-aurora" style={{ animationDelay: '-6s' }} />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[44rem] h-[44rem] bg-gradient-to-tr from-[#3dabab]/10 via-teal-200/10 to-transparent rounded-full blur-3xl pointer-events-none" />
       
       {/* Subtle Stage Pattern Texture */}
-      <div className="absolute inset-0 bg-stage-pattern opacity-40 dark:opacity-60 pointer-events-none" />
+      <div className="absolute inset-0 bg-stage-pattern opacity-60 dark:opacity-75 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
@@ -45,9 +45,9 @@ export const Hero: React.FC<HeroProps> = ({
           {/* Left Column: Core Value Proposition & Registration CTA */}
           <div className="lg:col-span-7 space-y-6">
             <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-bold tracking-wider uppercase text-[#1f5e5e] dark:text-[#52c5c5]">
-              <span className="flex items-center gap-1.5 bg-gradient-to-r from-teal-500/15 via-[#0ea5a5]/20 to-sky-500/15 border-2 border-[#0ea5a5]/40 px-3.5 py-1 rounded-full text-stone-900 dark:text-stone-100 font-bold shadow-xs">
-                <Sparkles className="w-3.5 h-3.5 text-[#0d9488] dark:text-[#2dd4bf]" />
-                <span className="text-black dark:text-white">Spring Admissions Open</span>
+              <span className="flex items-center gap-1.5 bg-[#ebf7f7] dark:bg-[#0d272b] border border-[#3dabab]/40 px-3.5 py-1 rounded-full text-[#1f5e5e] dark:text-[#4fd1d1] font-bold shadow-xs">
+                <Sparkles className="w-3.5 h-3.5 text-[#3dabab]" />
+                <span>Spring Admissions Open</span>
               </span>
               <span className="text-stone-400 dark:text-stone-600 hidden sm:inline">·</span>
               <span className="text-stone-900 dark:text-stone-100 hidden sm:inline font-extrabold tracking-wide">Think • Speak • Lead</span>
@@ -56,7 +56,7 @@ export const Hero: React.FC<HeroProps> = ({
                 href="https://maps.app.goo.gl/Uxyx9HLjUbGjjZCSA?g_st=ac"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[#0d9488] dark:text-[#2dd4bf] hover:text-[#0284c7] font-black hover:underline inline-flex items-center gap-1"
+                className="text-[#1f5e5e] dark:text-[#4fd1d1] hover:text-[#3dabab] font-black hover:underline inline-flex items-center gap-1"
                 title="View campus location in Google Maps"
               >
                 <span>📍 SpeakSmart, Kolkata</span>
@@ -64,7 +64,7 @@ export const Hero: React.FC<HeroProps> = ({
             </div>
 
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-stone-950 dark:text-white font-display leading-[1.1] text-balance">
-              We don&apos;t teach only public speaking. We teach communication as an <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0d9488] via-[#0284c7] to-[#6366f1] dark:from-[#2dd4bf] dark:via-[#38bdf8] dark:to-[#818cf8]">essential life skill</span>.
+              We don&apos;t teach only public speaking. We teach communication as an <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#1f5e5e] via-[#3dabab] to-[#0f766e] dark:from-[#4fd1d1] dark:via-[#3dabab] dark:to-[#2dd4bf]">essential life skill</span>.
             </h1>
 
             <p className="text-base sm:text-lg text-stone-700 dark:text-stone-200 leading-relaxed max-w-2xl font-medium">
@@ -77,7 +77,7 @@ export const Hero: React.FC<HeroProps> = ({
                 href="https://forms.gle/amSFYJ7xTY1oi97u8"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-6 py-3.5 text-sm sm:text-base font-black text-white bg-gradient-to-r from-[#0d9488] via-[#0284c7] to-[#2563eb] hover:from-[#0f766e] hover:to-[#1d4ed8] active:scale-[0.98] rounded-xl transition-all shadow-lg shadow-teal-500/25 hover:shadow-xl hover:shadow-cyan-500/30 cursor-pointer flex items-center gap-2 whitespace-nowrap"
+                className="px-6 py-3.5 text-sm sm:text-base font-black text-white bg-gradient-to-r from-[#3dabab] to-[#247575] hover:from-[#329696] hover:to-[#1f5e5e] active:scale-[0.98] rounded-md transition-all shadow-md hover:shadow-lg hover:shadow-[#3dabab]/25 cursor-pointer flex items-center gap-2 whitespace-nowrap"
               >
                 <span>Student Registration for New Semester</span>
                 <ExternalLink className="w-4 h-4" />
@@ -85,54 +85,56 @@ export const Hero: React.FC<HeroProps> = ({
 
               <button
                 onClick={() => onNavigate('speaksmart')}
-                className="px-5 py-3.5 text-sm sm:text-base font-bold text-stone-900 dark:text-stone-100 bg-white/90 dark:bg-[#0c2428] hover:bg-white dark:hover:bg-[#123035] hover:border-[#0ea5a5] border-2 border-stone-300 dark:border-stone-700 rounded-xl transition-all cursor-pointer flex items-center gap-2 whitespace-nowrap shadow-xs"
+                className="px-5 py-3.5 text-sm sm:text-base font-bold text-stone-900 dark:text-stone-100 bg-white/90 dark:bg-[#0c2428] hover:bg-[#f2f9f9] dark:hover:bg-[#123035] hover:border-[#3dabab] border border-stone-300 dark:border-stone-700 rounded-md transition-all cursor-pointer flex items-center gap-2 whitespace-nowrap shadow-xs"
               >
-                <BookOpen className="w-4 h-4 text-[#0d9488] dark:text-[#2dd4bf]" />
+                <BookOpen className="w-4 h-4 text-[#3dabab]" />
                 <span>Founder&apos;s Vision</span>
               </button>
 
               <button
                 onClick={() => onNavigate('aristri')}
-                className="px-4 py-3.5 text-sm sm:text-base font-bold text-stone-800 dark:text-stone-200 hover:text-black dark:hover:text-white hover:bg-teal-50 dark:hover:bg-teal-950/40 rounded-xl border border-teal-200 dark:border-teal-800/60 transition-colors cursor-pointer flex items-center gap-1.5 whitespace-nowrap"
+                className="px-4 py-3.5 text-sm sm:text-base font-bold text-[#1f5e5e] dark:text-[#4fd1d1] hover:text-[#3dabab] bg-[#ebf7f7]/80 dark:bg-[#0c2428]/70 hover:bg-[#ebf7f7] rounded-md border border-[#3dabab]/30 transition-colors cursor-pointer flex items-center gap-1.5 whitespace-nowrap"
               >
-                <Award className="w-4 h-4 text-[#0d9488] dark:text-[#2dd4bf]" />
+                <Award className="w-4 h-4 text-[#3dabab]" />
                 <span>What is ARISTRI™?</span>
               </button>
             </div>
 
-            {/* Vibrant Pedagogy Metric Strip (Directly from Founder Sreela Mitra's Address) */}
+            {/* Crisp Pedagogy Metric Strip */}
             <div className="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-3.5">
-              <div className="p-3.5 rounded-2xl bg-gradient-to-br from-teal-500/10 via-cyan-500/5 to-transparent border-2 border-teal-500/30 dark:border-teal-400/30 shadow-xs backdrop-blur-xs">
-                <p className="text-2xl sm:text-3xl font-black font-mono text-teal-700 dark:text-teal-300 tabular-nums">10 : 1</p>
-                <p className="text-xs text-stone-700 dark:text-stone-300 font-bold mt-0.5">Students to Mentor</p>
+              <div className="p-3.5 rounded-xl bg-white/80 dark:bg-[#0a1e22]/80 border border-[#3dabab]/30 shadow-xs backdrop-blur-xs">
+                <p className="text-2xl sm:text-3xl font-black font-mono text-[#1f5e5e] dark:text-[#4fd1d1] tabular-nums">10 : 1</p>
+                <p className="text-xs text-stone-800 dark:text-stone-200 font-bold mt-0.5">Students to Mentor</p>
               </div>
-              <div className="p-3.5 rounded-2xl bg-gradient-to-br from-emerald-500/10 via-teal-500/5 to-transparent border-2 border-emerald-500/30 dark:border-emerald-400/30 shadow-xs backdrop-blur-xs">
-                <p className="text-2xl sm:text-3xl font-black font-mono text-emerald-700 dark:text-emerald-300 tabular-nums">100%</p>
-                <p className="text-xs text-stone-700 dark:text-stone-300 font-bold mt-0.5">Every Student Speaks</p>
+              <div className="p-3.5 rounded-xl bg-white/80 dark:bg-[#0a1e22]/80 border border-[#3dabab]/30 shadow-xs backdrop-blur-xs">
+                <p className="text-2xl sm:text-3xl font-black font-mono text-[#1f5e5e] dark:text-[#4fd1d1] tabular-nums">100%</p>
+                <p className="text-xs text-stone-800 dark:text-stone-200 font-bold mt-0.5">Every Student Speaks</p>
               </div>
-              <div className="p-3.5 rounded-2xl bg-gradient-to-br from-sky-500/10 via-teal-500/5 to-transparent border-2 border-sky-500/30 dark:border-sky-400/30 shadow-xs backdrop-blur-xs">
-                <p className="text-2xl sm:text-3xl font-black font-mono text-sky-800 dark:text-sky-300 tabular-nums">Zero HW</p>
-                <p className="text-xs text-stone-700 dark:text-stone-300 font-bold mt-0.5">100% Studio Immersion</p>
+              <div className="p-3.5 rounded-xl bg-white/80 dark:bg-[#0a1e22]/80 border border-[#3dabab]/30 shadow-xs backdrop-blur-xs">
+                <p className="text-2xl sm:text-3xl font-black font-mono text-[#1f5e5e] dark:text-[#4fd1d1] tabular-nums">Zero HW</p>
+                <p className="text-xs text-stone-800 dark:text-stone-200 font-bold mt-0.5">100% Studio Immersion</p>
               </div>
-              <div className="p-3.5 rounded-2xl bg-gradient-to-br from-indigo-500/10 via-purple-500/5 to-transparent border-2 border-indigo-500/30 dark:border-indigo-400/30 shadow-xs backdrop-blur-xs">
-                <p className="text-2xl sm:text-3xl font-black font-mono text-indigo-700 dark:text-indigo-300 tabular-nums">Weekly</p>
-                <p className="text-xs text-stone-700 dark:text-stone-300 font-bold mt-0.5">Videos to Parents</p>
+              <div className="p-3.5 rounded-xl bg-white/80 dark:bg-[#0a1e22]/80 border border-[#3dabab]/30 shadow-xs backdrop-blur-xs">
+                <p className="text-2xl sm:text-3xl font-black font-mono text-[#1f5e5e] dark:text-[#4fd1d1] tabular-nums">Weekly</p>
+                <p className="text-xs text-stone-800 dark:text-stone-200 font-bold mt-0.5">Videos to Parents</p>
               </div>
             </div>
           </div>
 
           {/* Right Column: Star Students Showcase */}
           <div className="lg:col-span-5 relative">
-            {/* Multi-Chromatic Professional Card Glow Halo */}
-            <div className="absolute -inset-1.5 bg-gradient-to-r from-teal-500/35 via-cyan-400/25 to-indigo-500/35 rounded-3xl blur-xl opacity-75 pointer-events-none animate-aurora" />
+            {/* Subtle Teal Card Glow Halo */}
+            <div className="absolute -inset-1.5 bg-gradient-to-r from-[#3dabab]/35 via-teal-400/20 to-[#1f5e5e]/35 rounded-3xl blur-xl opacity-75 pointer-events-none animate-aurora" />
 
-            <div className="relative rounded-3xl overflow-hidden border-2 border-[#0ea5a5]/30 dark:border-teal-500/30 shadow-2xl bg-white/95 dark:bg-[#07191d]/95 backdrop-blur-md p-5 sm:p-6 space-y-4">
+            <div className="relative rounded-3xl overflow-hidden border-2 border-[#3dabab]/40 shadow-2xl bg-white/95 dark:bg-[#081b21]/95 backdrop-blur-md">
+              <div className="h-1.5 w-full bg-gradient-to-r from-[#1f5e5e] via-[#3dabab] to-[#1f5e5e]" />
+              <div className="p-5 sm:p-6 space-y-4">
               
               {/* Header */}
               <div className="flex items-center justify-between pb-3.5 border-b-2 border-stone-100 dark:border-stone-800">
                 <div className="flex items-center gap-2.5">
-                  <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#0d9488] to-[#0f766e] text-white flex items-center justify-center shadow-md">
-                    <Star className="w-4 h-4 fill-amber-300 text-amber-300 drop-shadow-xs" />
+                  <div className="w-9 h-9 rounded-xl bg-[#3dabab] text-white flex items-center justify-center shadow-md">
+                    <Star className="w-4 h-4 fill-white text-white drop-shadow-xs" />
                   </div>
                   <div>
                     <h3 className="text-base font-black text-stone-950 dark:text-white font-display leading-tight flex items-center gap-2">
@@ -259,6 +261,7 @@ export const Hero: React.FC<HeroProps> = ({
                 </button>
               </div>
 
+              </div>
             </div>
           </div>
 
@@ -296,14 +299,16 @@ export const Hero: React.FC<HeroProps> = ({
                 if (onSelectRuleCategory) onSelectRuleCategory('rule-onboarding');
                 onNavigate('rules');
               }}
-              className="group p-3 rounded-xl bg-white dark:bg-[#091a1d] hover:bg-[#ebf7f7]/50 dark:hover:bg-[#112a2f] border border-stone-200 dark:border-stone-800 hover:border-[#3dabab] dark:hover:border-[#3dabab] text-left transition-all cursor-pointer shadow-xs"
+              className="group p-3.5 rounded-xl bg-white/90 dark:bg-[#091a1d] hover:bg-[#f2f9f9] dark:hover:bg-[#0e272b] border border-stone-200 dark:border-stone-800 hover:border-[#3dabab] text-left transition-all cursor-pointer shadow-xs"
             >
-              <div className="flex items-center justify-between text-[#3dabab] mb-1">
-                <BookOpen className="w-4 h-4" />
-                <ArrowRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
+              <div className="flex items-center justify-between mb-2">
+                <span className="p-1.5 rounded-lg bg-[#ebf7f7] dark:bg-[#113136] text-[#1f5e5e] dark:text-[#4fd1d1]">
+                  <BookOpen className="w-3.5 h-3.5" />
+                </span>
+                <ArrowRight className="w-3.5 h-3.5 text-[#3dabab] opacity-0 group-hover:opacity-100 transition-opacity" />
               </div>
-              <p className="text-xs font-bold text-stone-900 dark:text-stone-100 group-hover:text-[#1f5e5e] dark:group-hover:text-[#52c5c5]">Registration Checklist</p>
-              <p className="text-[11px] text-stone-500 dark:text-stone-400 leading-tight mt-0.5">Enrolment & digital agreement forms</p>
+              <p className="text-xs font-extrabold text-stone-950 dark:text-stone-100 group-hover:text-[#1f5e5e] dark:group-hover:text-[#4fd1d1]">Registration Checklist</p>
+              <p className="text-[11px] text-stone-600 dark:text-stone-400 leading-tight mt-0.5">Enrolment & digital agreement forms</p>
             </button>
 
             <button
@@ -311,14 +316,16 @@ export const Hero: React.FC<HeroProps> = ({
                 if (onSelectRuleCategory) onSelectRuleCategory('rule-feedback');
                 onNavigate('rules');
               }}
-              className="group p-3 rounded-xl bg-white dark:bg-[#091a1d] hover:bg-[#ebf7f7]/50 dark:hover:bg-[#112a2f] border border-stone-200 dark:border-stone-800 hover:border-[#3dabab] dark:hover:border-[#3dabab] text-left transition-all cursor-pointer shadow-xs"
+              className="group p-3.5 rounded-xl bg-white/90 dark:bg-[#091a1d] hover:bg-[#f2f9f9] dark:hover:bg-[#0e272b] border border-stone-200 dark:border-stone-800 hover:border-[#3dabab] text-left transition-all cursor-pointer shadow-xs"
             >
-              <div className="flex items-center justify-between text-[#3dabab] mb-1">
-                <Mic2 className="w-4 h-4" />
-                <ArrowRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
+              <div className="flex items-center justify-between mb-2">
+                <span className="p-1.5 rounded-lg bg-[#ebf7f7] dark:bg-[#113136] text-[#1f5e5e] dark:text-[#4fd1d1]">
+                  <Mic2 className="w-3.5 h-3.5" />
+                </span>
+                <ArrowRight className="w-3.5 h-3.5 text-[#3dabab] opacity-0 group-hover:opacity-100 transition-opacity" />
               </div>
-              <p className="text-xs font-bold text-stone-900 dark:text-stone-100 group-hover:text-[#1f5e5e] dark:group-hover:text-[#52c5c5]">Weekly Video Reports</p>
-              <p className="text-[11px] text-stone-500 dark:text-stone-400 leading-tight mt-0.5">Class WhatsApp feedback protocol</p>
+              <p className="text-xs font-extrabold text-stone-950 dark:text-stone-100 group-hover:text-[#1f5e5e] dark:group-hover:text-[#4fd1d1]">Weekly Video Reports</p>
+              <p className="text-[11px] text-stone-600 dark:text-stone-400 leading-tight mt-0.5">Class WhatsApp feedback protocol</p>
             </button>
 
             <button
@@ -326,14 +333,16 @@ export const Hero: React.FC<HeroProps> = ({
                 if (onSelectRuleCategory) onSelectRuleCategory('rule-attendance');
                 onNavigate('rules');
               }}
-              className="group p-3 rounded-xl bg-white dark:bg-[#091a1d] hover:bg-[#ebf7f7]/50 dark:hover:bg-[#112a2f] border border-stone-200 dark:border-stone-800 hover:border-[#3dabab] dark:hover:border-[#3dabab] text-left transition-all cursor-pointer shadow-xs"
+              className="group p-3.5 rounded-xl bg-white/90 dark:bg-[#091a1d] hover:bg-[#f2f9f9] dark:hover:bg-[#0e272b] border border-stone-200 dark:border-stone-800 hover:border-[#3dabab] text-left transition-all cursor-pointer shadow-xs"
             >
-              <div className="flex items-center justify-between text-[#3dabab] mb-1">
-                <Clock className="w-4 h-4" />
-                <ArrowRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
+              <div className="flex items-center justify-between mb-2">
+                <span className="p-1.5 rounded-lg bg-[#ebf7f7] dark:bg-[#113136] text-[#1f5e5e] dark:text-[#4fd1d1]">
+                  <Clock className="w-3.5 h-3.5" />
+                </span>
+                <ArrowRight className="w-3.5 h-3.5 text-[#3dabab] opacity-0 group-hover:opacity-100 transition-opacity" />
               </div>
-              <p className="text-xs font-bold text-stone-900 dark:text-stone-100 group-hover:text-[#1f5e5e] dark:group-hover:text-[#52c5c5]">1 Make-Up / Week</p>
-              <p className="text-[11px] text-stone-500 dark:text-stone-400 leading-tight mt-0.5">Attendance & seat retention rules</p>
+              <p className="text-xs font-extrabold text-stone-950 dark:text-stone-100 group-hover:text-[#1f5e5e] dark:group-hover:text-[#4fd1d1]">1 Make-Up / Week</p>
+              <p className="text-[11px] text-stone-600 dark:text-stone-400 leading-tight mt-0.5">Attendance & seat retention rules</p>
             </button>
 
             <button
@@ -341,14 +350,16 @@ export const Hero: React.FC<HeroProps> = ({
                 if (onSelectRuleCategory) onSelectRuleCategory('rule-exams');
                 onNavigate('rules');
               }}
-              className="group p-3 rounded-xl bg-white dark:bg-[#091a1d] hover:bg-[#ebf7f7]/50 dark:hover:bg-[#112a2f] border border-stone-200 dark:border-stone-800 hover:border-[#3dabab] dark:hover:border-[#3dabab] text-left transition-all cursor-pointer shadow-xs"
+              className="group p-3.5 rounded-xl bg-white/90 dark:bg-[#091a1d] hover:bg-[#f2f9f9] dark:hover:bg-[#0e272b] border border-stone-200 dark:border-stone-800 hover:border-[#3dabab] text-left transition-all cursor-pointer shadow-xs"
             >
-              <div className="flex items-center justify-between text-[#3dabab] mb-1">
-                <Award className="w-4 h-4" />
-                <ArrowRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
+              <div className="flex items-center justify-between mb-2">
+                <span className="p-1.5 rounded-lg bg-[#ebf7f7] dark:bg-[#113136] text-[#1f5e5e] dark:text-[#4fd1d1]">
+                  <Award className="w-3.5 h-3.5" />
+                </span>
+                <ArrowRight className="w-3.5 h-3.5 text-[#3dabab] opacity-0 group-hover:opacity-100 transition-opacity" />
               </div>
-              <p className="text-xs font-bold text-stone-900 dark:text-stone-100 group-hover:text-[#1f5e5e] dark:group-hover:text-[#52c5c5]">Exams & GOI Cert</p>
-              <p className="text-[11px] text-stone-500 dark:text-stone-400 leading-tight mt-0.5">July–Nov global testing window</p>
+              <p className="text-xs font-extrabold text-stone-950 dark:text-stone-100 group-hover:text-[#1f5e5e] dark:group-hover:text-[#4fd1d1]">Exams & GOI Cert</p>
+              <p className="text-[11px] text-stone-600 dark:text-stone-400 leading-tight mt-0.5">July–Nov global testing window</p>
             </button>
 
             <button
@@ -356,14 +367,16 @@ export const Hero: React.FC<HeroProps> = ({
                 if (onSelectRuleCategory) onSelectRuleCategory('rule-financial');
                 onNavigate('rules');
               }}
-              className="group p-3 rounded-xl bg-white dark:bg-[#091a1d] hover:bg-[#ebf7f7]/50 dark:hover:bg-[#112a2f] border border-stone-200 dark:border-stone-800 hover:border-[#3dabab] dark:hover:border-[#3dabab] text-left transition-all cursor-pointer col-span-2 sm:col-span-1 shadow-xs"
+              className="group p-3.5 rounded-xl bg-white/90 dark:bg-[#091a1d] hover:bg-[#f2f9f9] dark:hover:bg-[#0e272b] border border-stone-200 dark:border-stone-800 hover:border-[#3dabab] text-left transition-all cursor-pointer col-span-2 sm:col-span-1 shadow-xs"
             >
-              <div className="flex items-center justify-between text-[#3dabab] mb-1">
-                <ShieldCheck className="w-4 h-4" />
-                <ArrowRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
+              <div className="flex items-center justify-between mb-2">
+                <span className="p-1.5 rounded-lg bg-[#ebf7f7] dark:bg-[#113136] text-[#1f5e5e] dark:text-[#4fd1d1]">
+                  <ShieldCheck className="w-3.5 h-3.5" />
+                </span>
+                <ArrowRight className="w-3.5 h-3.5 text-[#3dabab] opacity-0 group-hover:opacity-100 transition-opacity" />
               </div>
-              <p className="text-xs font-bold text-stone-900 dark:text-stone-100 group-hover:text-[#1f5e5e] dark:group-hover:text-[#52c5c5]">Fees & Bank Details</p>
-              <p className="text-[11px] text-stone-500 dark:text-stone-400 leading-tight mt-0.5">Rs. 4,000/mo by 15th · UPI/ICICI</p>
+              <p className="text-xs font-extrabold text-stone-950 dark:text-stone-100 group-hover:text-[#1f5e5e] dark:group-hover:text-[#4fd1d1]">Fees & Bank Details</p>
+              <p className="text-[11px] text-stone-600 dark:text-stone-400 leading-tight mt-0.5">Rs. 4,000/mo by 15th · UPI/ICICI</p>
             </button>
           </div>
         </div>

@@ -15,8 +15,8 @@ export const Footer: React.FC<FooterProps> = () => {
   };
 
   return (
-    <footer className="bg-gradient-to-b from-[#edf5f6] via-[#f4f8f9] to-[#e7f0f2] dark:from-[#061517] dark:via-[#08191c] dark:to-[#051113] text-stone-700 dark:text-stone-300 border-t border-stone-200/90 dark:border-stone-800 transition-colors duration-200">
-      {/* Brand Teal Accent Bar echoing the official letterhead */}
+    <footer className="bg-stone-50 dark:bg-[#061517] text-stone-700 dark:text-stone-300 border-t border-stone-200/90 dark:border-stone-800 transition-colors duration-200">
+      {/* Official Teal Top Accent Bar */}
       <div className="h-1 bg-gradient-to-r from-[#1f5e5e] via-[#3dabab] to-[#1f5e5e]" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-8">
@@ -40,7 +40,7 @@ export const Footer: React.FC<FooterProps> = () => {
                 alt="SpeakSmart Centre for Communication"
                 className="h-10 w-auto object-contain shrink-0 hidden dark:block"
               />
-              <p className="text-xs font-semibold text-[#1f5e5e] dark:text-[#52c5c5] tracking-wider">
+              <p className="text-xs font-bold text-[#1f5e5e] dark:text-[#4fd1d1] tracking-wider">
                 Think • Speak • Lead
               </p>
             </div>
@@ -50,7 +50,7 @@ export const Footer: React.FC<FooterProps> = () => {
             <span className="inline-flex items-center px-3 py-1 rounded-md text-xs font-mono font-bold bg-white dark:bg-stone-800 text-stone-800 dark:text-stone-200 border border-stone-200 dark:border-stone-700 shadow-2xs">
               LLPIN: ACO-6485
             </span>
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-semibold bg-[#3dabab]/10 text-[#1f5e5e] dark:text-[#52c5c5] border border-[#3dabab]/25">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-semibold bg-[#ebf7f7] dark:bg-[#0c272b] text-[#1f5e5e] dark:text-[#4fd1d1] border border-[#3dabab]/30">
               <ShieldCheck className="w-3.5 h-3.5 text-[#3dabab]" />
               Double Certified: GOI &amp; SpeakSmart
             </span>
@@ -62,13 +62,13 @@ export const Footer: React.FC<FooterProps> = () => {
           
           {/* Column 1: About the Centre */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#1f5e5e]">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[#1f5e5e] dark:text-[#4fd1d1]">
               About the Centre
             </h4>
-            <p className="text-sm text-stone-600 leading-relaxed">
+            <p className="text-sm text-stone-700 dark:text-stone-300 leading-relaxed">
               Kolkata's premier communication studio for youth public speaking, intellectual poise, and leadership communication. Official home to the ARISTRI™ Examination Board (Express • Evolve • Excel).
             </p>
-            <p className="text-xs text-stone-500 italic pt-1">
+            <p className="text-xs text-stone-500 dark:text-stone-400 italic pt-1">
               Academic direction conceived by Founder Sreela Mitra.
             </p>
             <div className="pt-1">
@@ -76,7 +76,7 @@ export const Footer: React.FC<FooterProps> = () => {
                 href="/assets/aistudio/What_is_SpeakSmart_b1e4544e.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1f5e5e] hover:text-[#3dabab] hover:underline"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1f5e5e] dark:text-[#4fd1d1] hover:text-[#3dabab] hover:underline"
               >
                 <span>Read Founder's Vision (PDF)</span>
                 <ExternalLink className="w-3 h-3" />
@@ -86,11 +86,11 @@ export const Footer: React.FC<FooterProps> = () => {
 
           {/* Column 2: Studio Campus */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#1f5e5e] flex items-center gap-1.5">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[#1f5e5e] dark:text-[#4fd1d1] flex items-center gap-1.5">
               <MapPin className="w-3.5 h-3.5 text-[#3dabab]" />
               SpeakSmart Centre for Communication
             </h4>
-            <address className="not-italic text-sm text-stone-800 leading-relaxed font-medium">
+            <address className="not-italic text-sm text-stone-800 dark:text-stone-200 leading-relaxed font-medium">
               2E, Shivam Chambers,<br />
               53 Syed Amir Ali Avenue, 2nd Floor,<br />
               Kolkata - 700019, West Bengal
@@ -100,24 +100,24 @@ export const Footer: React.FC<FooterProps> = () => {
                 href="https://maps.app.goo.gl/Uxyx9HLjUbGjjZCSA?g_st=ac"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#3dabab] hover:text-[#1f5e5e] hover:underline"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1f5e5e] dark:text-[#4fd1d1] hover:text-[#3dabab] hover:underline"
               >
                 <span>View on Google Maps</span>
                 <ExternalLink className="w-3 h-3" />
               </a>
             </div>
-            <div className="pt-2 text-xs text-stone-600 flex items-start gap-1.5">
-              <Clock className="w-3.5 h-3.5 text-stone-400 shrink-0 mt-0.5" />
+            <div className="pt-2 text-xs text-stone-600 dark:text-stone-400 flex items-start gap-1.5">
+              <Clock className="w-3.5 h-3.5 text-[#3dabab] shrink-0 mt-0.5" />
               <span className="leading-snug">
-                <span className="font-semibold text-stone-800">Mon – Fri:</span> 11:00 AM – 6:30 PM<br />
-                <span className="font-semibold text-stone-800">Sat:</span> 10:00 AM – 5:30 PM
+                <span className="font-semibold text-stone-800 dark:text-stone-200">Mon – Fri:</span> 11:00 AM – 6:30 PM<br />
+                <span className="font-semibold text-stone-800 dark:text-stone-200">Sat:</span> 10:00 AM – 5:30 PM
               </span>
             </div>
           </div>
 
           {/* Column 3: Direct Inquiries */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#1f5e5e]">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[#1f5e5e] dark:text-[#4fd1d1]">
               Direct Inquiries
             </h4>
             <div className="space-y-2.5 text-sm">
@@ -125,7 +125,7 @@ export const Footer: React.FC<FooterProps> = () => {
                 <Phone className="w-4 h-4 text-[#3dabab] shrink-0" />
                 <a
                   href="tel:+919830064596"
-                  className="font-bold text-stone-900 hover:text-[#3dabab] transition-colors"
+                  className="font-bold text-stone-900 dark:text-white hover:text-[#3dabab] transition-colors"
                 >
                   +91 98300 64596
                 </a>
@@ -133,9 +133,9 @@ export const Footer: React.FC<FooterProps> = () => {
                   href="https://wa.me/919830064596"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200 hover:bg-emerald-100 transition-colors ml-1"
+                  className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-800 dark:text-emerald-200 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-200 dark:border-emerald-800 hover:bg-emerald-100 transition-colors ml-1"
                 >
-                  <MessageCircle className="w-3 h-3 text-emerald-600" />
+                  <MessageCircle className="w-3 h-3 text-emerald-600 dark:text-emerald-400" />
                   WhatsApp
                 </a>
               </div>
@@ -144,7 +144,7 @@ export const Footer: React.FC<FooterProps> = () => {
                 <Mail className="w-4 h-4 text-[#3dabab] shrink-0" />
                 <a
                   href="mailto:speaksmart.communication@gmail.com"
-                  className="text-stone-700 hover:text-[#3dabab] transition-colors font-medium break-all text-xs sm:text-sm"
+                  className="text-stone-700 dark:text-stone-300 hover:text-[#3dabab] transition-colors font-medium break-all text-xs sm:text-sm"
                 >
                   speaksmart.communication@gmail.com
                 </a>

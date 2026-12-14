@@ -41,14 +41,16 @@ export interface StudentTestimonial {
 
 export interface ParentTestimonial {
   id: string;
-  parentName: string;
-  childName: string;
-  childGrade: string;
+  parentRole: string;
+  cohortContext: string;
   programEnrolled: string;
+  focusTheme: string;
   quote: string;
   outcomeMetric: string;
+  durationBadge: string;
+  accentColor: string;
+  image: string;
   location: string;
-  avatarInitials: string;
 }
 
 export interface RuleCategory {

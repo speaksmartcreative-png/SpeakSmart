@@ -41,7 +41,7 @@
   }
 }
 
-/* Vibrant Academic & Stage Atmosphere Styles */
+/* Academic & Stage Atmosphere Styles */
 @keyframes aurora-pulse {
   0%, 100% {
     transform: translateY(0px) scale(1);
@@ -70,20 +70,19 @@
   animation: float-gentle 7s ease-in-out infinite;
 }
 
-/* Acoustic soundwave and podium grid texture */
+/* Subtle architectural podium & acoustic grid matrix */
 .bg-stage-pattern {
   background-image: 
-    radial-gradient(circle at 50% 50%, rgba(61, 171, 171, 0.08) 1.5px, transparent 1.5px),
-    linear-gradient(to right, rgba(61, 171, 171, 0.035) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(61, 171, 171, 0.035) 1px, transparent 1px);
+    radial-gradient(circle at 50% 50%, rgba(61, 171, 171, 0.08) 1px, transparent 1px),
+    linear-gradient(to right, rgba(61, 171, 171, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(61, 171, 171, 0.04) 1px, transparent 1px);
   background-size: 32px 32px, 64px 64px, 64px 64px;
 }
 
 .dark .bg-stage-pattern {
   background-image: 
-    radial-gradient(circle at 50% 50%, rgba(79, 209, 209, 0.12) 1.5px, transparent 1.5px),
+    radial-gradient(circle at 50% 50%, rgba(79, 209, 209, 0.09) 1px, transparent 1px),
     linear-gradient(to right, rgba(79, 209, 209, 0.05) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(79, 209, 209, 0.05) 1px, transparent 1px);
   background-size: 32px 32px, 64px 64px, 64px 64px;
 }
-

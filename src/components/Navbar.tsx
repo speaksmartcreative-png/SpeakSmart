@@ -71,7 +71,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     <>
       <header className="sticky top-0 z-40 bg-white/95 dark:bg-[#071618]/95 backdrop-blur-md text-stone-900 dark:text-stone-100 border-b border-stone-200 dark:border-stone-800 shadow-xs transition-colors duration-200">
         
-        {/* Signature Teal Letterhead Accent Strip */}
+        {/* Official Teal Letterhead Strip */}
         <div className="h-1 bg-gradient-to-r from-[#1f5e5e] via-[#3dabab] to-[#1f5e5e]" />
 
         {/* Main Navigation Bar */}
@@ -111,8 +111,8 @@ export const Navbar: React.FC<NavbarProps> = ({
               onClick={() => handleLinkClick('speaksmart')}
               className={`px-2.5 xl:px-3.5 py-2 rounded-lg whitespace-nowrap shrink-0 transition-all cursor-pointer ${
                 currentView === 'speaksmart'
-                  ? 'bg-[#3dabab]/15 text-[#1f5e5e] dark:text-[#52c5c5] font-bold border border-[#3dabab]/35 shadow-2xs'
-                  : 'hover:text-stone-950 dark:hover:text-white hover:bg-stone-100/90 dark:hover:bg-stone-850'
+                  ? 'bg-[#3dabab]/15 text-[#1f5e5e] dark:text-[#4fd1d1] font-bold border border-[#3dabab]/30'
+                  : 'hover:text-stone-950 dark:hover:text-white hover:bg-stone-100 dark:hover:bg-stone-850'
               }`}
             >
               What is SpeakSmart
@@ -122,8 +122,8 @@ export const Navbar: React.FC<NavbarProps> = ({
               onClick={() => handleLinkClick('aristri')}
               className={`px-2.5 xl:px-3.5 py-2 rounded-lg whitespace-nowrap shrink-0 transition-all cursor-pointer ${
                 currentView === 'aristri'
-                  ? 'bg-[#3dabab]/15 text-[#1f5e5e] dark:text-[#52c5c5] font-bold border border-[#3dabab]/35 shadow-2xs'
-                  : 'hover:text-stone-950 dark:hover:text-white hover:bg-stone-100/90 dark:hover:bg-stone-850'
+                  ? 'bg-[#3dabab]/15 text-[#1f5e5e] dark:text-[#4fd1d1] font-bold border border-[#3dabab]/30'
+                  : 'hover:text-stone-950 dark:hover:text-white hover:bg-stone-100 dark:hover:bg-stone-850'
               }`}
             >
               What is ARISTRI™
@@ -139,8 +139,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                 onClick={() => handleLinkClick('testimonials')}
                 className={`flex items-center gap-1 px-2.5 xl:px-3.5 py-2 rounded-lg whitespace-nowrap shrink-0 transition-all cursor-pointer ${
                   isTestimonialActive
-                    ? 'bg-[#3dabab]/15 text-[#1f5e5e] dark:text-[#52c5c5] font-bold border border-[#3dabab]/35 shadow-2xs'
-                    : 'hover:text-stone-950 dark:hover:text-white hover:bg-stone-100/90 dark:hover:bg-stone-850'
+                    ? 'bg-[#3dabab]/15 text-[#1f5e5e] dark:text-[#4fd1d1] font-bold border border-[#3dabab]/30'
+                    : 'hover:text-stone-950 dark:hover:text-white hover:bg-stone-100 dark:hover:bg-stone-850'
                 }`}
               >
                 <span>Testimonials</span>
@@ -153,11 +153,11 @@ export const Navbar: React.FC<NavbarProps> = ({
                     onClick={() => handleLinkClick('student-testimonials')}
                     className={`w-full text-left p-2.5 rounded-lg text-xs font-semibold flex items-center gap-3 transition-colors cursor-pointer ${
                       currentView === 'student-testimonials' 
-                        ? 'text-[#3dabab] bg-[#3dabab]/10 dark:bg-[#3dabab]/20 font-bold' 
-                        : 'text-stone-700 dark:text-stone-300 hover:bg-stone-50 dark:hover:bg-stone-800 hover:text-stone-950 dark:hover:text-white'
+                        ? 'text-[#1f5e5e] dark:text-[#4fd1d1] bg-[#3dabab]/10 dark:bg-[#3dabab]/20 font-bold' 
+                        : 'text-stone-700 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-800 hover:text-stone-950 dark:hover:text-white'
                     }`}
                   >
-                    <div className="w-8 h-8 rounded-lg bg-[#3dabab]/15 text-[#1f5e5e] dark:text-[#52c5c5] flex items-center justify-center shrink-0">
+                    <div className="w-8 h-8 rounded-lg bg-[#3dabab]/15 text-[#1f5e5e] dark:text-[#4fd1d1] flex items-center justify-center shrink-0">
                       <GraduationCap className="w-4 h-4 text-[#3dabab]" />
                     </div>
                     <div>
@@ -172,11 +172,11 @@ export const Navbar: React.FC<NavbarProps> = ({
                     onClick={() => handleLinkClick('parent-testimonials')}
                     className={`w-full text-left p-2.5 rounded-lg text-xs font-semibold flex items-center gap-3 transition-colors cursor-pointer ${
                       currentView === 'parent-testimonials' 
-                        ? 'text-[#3dabab] bg-[#3dabab]/10 dark:bg-[#3dabab]/20 font-bold' 
-                        : 'text-stone-700 dark:text-stone-300 hover:bg-stone-50 dark:hover:bg-stone-800 hover:text-stone-950 dark:hover:text-white'
+                        ? 'text-[#1f5e5e] dark:text-[#4fd1d1] bg-[#3dabab]/10 dark:bg-[#3dabab]/20 font-bold' 
+                        : 'text-stone-700 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-800 hover:text-stone-950 dark:hover:text-white'
                     }`}
                   >
-                    <div className="w-8 h-8 rounded-lg bg-[#3dabab]/15 text-[#1f5e5e] dark:text-[#52c5c5] flex items-center justify-center shrink-0">
+                    <div className="w-8 h-8 rounded-lg bg-[#3dabab]/15 text-[#1f5e5e] dark:text-[#4fd1d1] flex items-center justify-center shrink-0">
                       <Users className="w-4 h-4 text-[#3dabab]" />
                     </div>
                     <div>
@@ -192,8 +192,8 @@ export const Navbar: React.FC<NavbarProps> = ({
               onClick={() => handleLinkClick('updates')}
               className={`px-2.5 xl:px-3.5 py-2 rounded-lg whitespace-nowrap shrink-0 transition-all cursor-pointer ${
                 currentView === 'updates'
-                  ? 'bg-[#3dabab]/15 text-[#1f5e5e] dark:text-[#52c5c5] font-bold border border-[#3dabab]/35 shadow-2xs'
-                  : 'hover:text-stone-950 dark:hover:text-white hover:bg-stone-100/90 dark:hover:bg-stone-850'
+                  ? 'bg-[#3dabab]/15 text-[#1f5e5e] dark:text-[#4fd1d1] font-bold border border-[#3dabab]/30'
+                  : 'hover:text-stone-950 dark:hover:text-white hover:bg-stone-100 dark:hover:bg-stone-850'
               }`}
             >
               Updates &amp; Exams
@@ -203,8 +203,8 @@ export const Navbar: React.FC<NavbarProps> = ({
               onClick={() => handleLinkClick('rules')}
               className={`px-2.5 xl:px-3.5 py-2 rounded-lg whitespace-nowrap shrink-0 transition-all cursor-pointer ${
                 currentView === 'rules'
-                  ? 'bg-[#3dabab]/15 text-[#1f5e5e] dark:text-[#52c5c5] font-bold border border-[#3dabab]/35 shadow-2xs'
-                  : 'hover:text-stone-950 dark:hover:text-white hover:bg-stone-100/90 dark:hover:bg-stone-850'
+                  ? 'bg-[#3dabab]/15 text-[#1f5e5e] dark:text-[#4fd1d1] font-bold border border-[#3dabab]/30'
+                  : 'hover:text-stone-950 dark:hover:text-white hover:bg-stone-100 dark:hover:bg-stone-850'
               }`}
             >
               Rules &amp; Code
@@ -218,7 +218,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               href="https://forms.gle/amSFYJ7xTY1oi97u8"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-3.5 xl:px-5 py-2 xl:py-2.5 text-xs xl:text-sm font-bold text-white bg-gradient-to-r from-[#3dabab] to-[#247575] hover:from-[#359b9b] hover:to-[#1c5c5c] active:scale-[0.98] rounded-lg transition-all shadow-md shadow-[#3dabab]/20 hover:shadow-lg hover:shadow-[#3dabab]/30 cursor-pointer flex items-center gap-1.5 xl:gap-2 whitespace-nowrap"
+              className="px-3.5 xl:px-5 py-2 xl:py-2.5 text-xs xl:text-sm font-bold text-white bg-gradient-to-r from-[#3dabab] to-[#247575] hover:from-[#329696] hover:to-[#1f5e5e] active:scale-[0.98] rounded-md transition-all shadow-sm hover:shadow-[#3dabab]/25 cursor-pointer flex items-center gap-1.5 xl:gap-2 whitespace-nowrap"
             >
               <span className="hidden xl:inline">Register for New Semester</span>
               <span className="xl:hidden">Register</span>

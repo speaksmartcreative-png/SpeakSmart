@@ -159,16 +159,16 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
 
   return (
     <section id="what-is-speaksmart" className="relative py-16 md:py-24 bg-gradient-to-b from-[#f3fafb]/85 via-[#e8f6f7]/80 to-[#edf7f9]/85 dark:from-[#061517]/90 dark:via-[#092226]/85 dark:to-[#071618]/90 text-stone-900 dark:text-stone-100 border-b border-stone-200/80 dark:border-stone-800 overflow-hidden">
-      {/* Decorative Aurora Ambient Orbs & Subtle Matrix Grid */}
-      <div className="absolute top-0 right-10 w-[34rem] h-[30rem] bg-gradient-to-br from-[#3dabab]/25 via-teal-200/20 to-transparent dark:from-[#3dabab]/20 dark:via-teal-800/10 rounded-full blur-3xl pointer-events-none animate-aurora" />
-      <div className="absolute top-1/3 left-0 w-80 h-80 bg-gradient-to-tr from-cyan-300/20 via-[#3dabab]/15 to-transparent dark:from-cyan-800/20 dark:via-[#3dabab]/10 rounded-full blur-3xl pointer-events-none animate-float-slow" />
-      <div className="absolute bottom-20 right-1/4 w-96 h-96 bg-cyan-300/20 dark:bg-cyan-800/10 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute inset-0 bg-stage-pattern opacity-40 dark:opacity-60 pointer-events-none" />
+      {/* Decorative Ambient Orbs */}
+      <div className="absolute top-0 right-10 w-[34rem] h-[30rem] bg-gradient-to-br from-[#3dabab]/20 via-cyan-200/15 to-transparent dark:from-[#3dabab]/15 dark:via-teal-700/10 rounded-full blur-3xl pointer-events-none animate-aurora" />
+      <div className="absolute top-1/3 left-0 w-80 h-80 bg-gradient-to-tr from-[#1f5e5e]/15 via-teal-200/15 to-transparent dark:from-[#1f5e5e]/15 rounded-full blur-3xl pointer-events-none animate-float-slow" />
+      <div className="absolute bottom-20 right-1/4 w-96 h-96 bg-gradient-to-tl from-[#3dabab]/15 via-cyan-100/15 to-transparent dark:from-[#3dabab]/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute inset-0 bg-stage-pattern opacity-45 dark:opacity-60 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header with Official Brand Credentials */}
-        <div className="mb-10 pb-8 border-b border-stone-200 dark:border-stone-800">
+        <div className="mb-10 pb-8 border-b border-stone-200/80 dark:border-stone-800">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
             <div className="flex items-center gap-4">
               <img
@@ -177,16 +177,16 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
                 className="h-16 sm:h-20 w-auto object-contain shrink-0"
               />
               <div>
-                <div className="flex flex-wrap items-center gap-2 text-xs font-bold tracking-wider uppercase text-[#1f5e5e] mb-1">
-                  <span className="w-2.5 h-0.5 bg-[#3dabab]"></span>
+                <div className="flex flex-wrap items-center gap-2 text-xs font-bold tracking-wider uppercase text-[#1f5e5e] dark:text-[#4fd1d1] mb-1">
+                  <span className="w-2.5 h-0.5 bg-[#3dabab] rounded-full"></span>
                   <span>Founder&apos;s Video Address &amp; Pedagogy</span>
-                  <span className="text-stone-300">·</span>
-                  <span className="font-mono text-stone-500">LLPIN: ACO-6485</span>
+                  <span className="text-stone-300 dark:text-stone-600">·</span>
+                  <span className="font-mono text-[#1f5e5e] dark:text-[#4fd1d1]">LLPIN: ACO-6485</span>
                 </div>
-                <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-stone-950 font-display tracking-tight leading-tight">
-                  What is <span className="font-script text-4xl sm:text-5xl text-stone-950">Speak</span><span className="font-script text-4xl sm:text-5xl text-[#3dabab]">Smart</span>?
+                <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-stone-950 dark:text-white font-display tracking-tight leading-tight">
+                  What is <span className="font-script text-4xl sm:text-5xl text-stone-950 dark:text-white">Speak</span><span className="font-script text-4xl sm:text-5xl text-[#3dabab]">Smart</span>?
                 </h2>
-                <p className="text-sm font-bold text-[#1f5e5e] tracking-wide mt-1">
+                <p className="text-sm font-bold text-[#1f5e5e] dark:text-[#4fd1d1] tracking-wide mt-1">
                   Think • Speak • Lead · Watch Founder Mrs. Sreela Mitra Explain the Pedagogy
                 </p>
               </div>
@@ -194,7 +194,7 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
 
             {/* Quick Badge Indicating Founder Video Address */}
             <div className="flex items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold bg-[#f2f9f9] text-[#1f5e5e] border border-[#3dabab]/30">
+              <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#f2f9f9] dark:bg-[#0d272b] text-[#1f5e5e] dark:text-[#4fd1d1] border border-[#3dabab]/40 shadow-xs">
                 <VideoIcon className="w-3.5 h-3.5 text-[#3dabab]" />
                 <span>Founder Recorded Address</span>
               </span>
@@ -207,16 +207,16 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
         {/* ======================================================== */}
         <div className="mb-20 rounded-3xl overflow-hidden bg-gradient-to-b from-[#060c0e] via-[#0b171a] to-[#070e10] text-white border border-[#3dabab]/40 shadow-2xl relative">
           {/* Ambient Spotlight & Stage Glow Effects */}
-          <div className="absolute top-0 left-1/4 w-[600px] h-[350px] bg-gradient-to-b from-[#3dabab]/25 via-teal-500/10 to-transparent rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute bottom-0 right-10 w-[450px] h-[300px] bg-[#1f5e5e]/25 rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute inset-0 bg-[radial-gradient(#3dabab_1px,transparent_1px)] [background-size:28px_28px] opacity-10 pointer-events-none" />
+          <div className="absolute top-0 left-1/4 w-[600px] h-[350px] bg-gradient-to-b from-[#3dabab]/20 via-teal-500/10 to-transparent rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute bottom-0 right-10 w-[450px] h-[300px] bg-gradient-to-tl from-[#1f5e5e]/20 via-cyan-500/10 to-transparent rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute inset-0 bg-[radial-gradient(#3dabab_1px,transparent_1px)] [background-size:28px_28px] opacity-15 pointer-events-none" />
 
           <div className="p-6 sm:p-10 lg:p-12 relative z-10">
             {/* Stage Header */}
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 pb-8 border-b border-stone-800/80">
               <div className="space-y-2">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-widest bg-[#3dabab]/20 text-[#4fd1d1] border border-[#3dabab]/40 backdrop-blur-md shadow-[0_0_20px_rgba(61,171,171,0.25)]">
-                  <span className="w-2 h-2 rounded-full bg-[#3dabab] animate-pulse" />
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-widest bg-[#3dabab]/15 text-[#4fd1d1] border border-[#3dabab]/35 backdrop-blur-md">
+                  <span className="w-2 h-2 rounded-full bg-[#4fd1d1] animate-pulse" />
                   <span>Founding Leadership &amp; Direction</span>
                 </div>
                 <h3 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white font-display tracking-tight leading-tight">
@@ -248,10 +248,10 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
                   {/* Top Badge Row */}
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div className="flex items-center gap-2">
-                      <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-gradient-to-r from-[#3dabab] to-[#277979] text-white shadow-[0_0_15px_rgba(61,171,171,0.4)]">
+                      <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-[#3dabab] text-white shadow-sm">
                         ★ Founder &amp; Chief Pedagogical Director
                       </span>
-                      <span className="hidden sm:inline-flex items-center gap-1 text-[11px] font-bold text-teal-200 bg-stone-900/90 px-2.5 py-0.5 rounded-full border border-[#3dabab]/30">
+                      <span className="hidden sm:inline-flex items-center gap-1 text-[11px] font-bold text-[#4fd1d1] bg-[#3dabab]/15 px-2.5 py-0.5 rounded-full border border-[#3dabab]/35">
                         Pedagogical Architect
                       </span>
                     </div>
@@ -336,7 +336,7 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
                   </div>
                   <button
                     onClick={() => { setSelectedLeaderModal('sreela'); setModalPhotoIdx(0); }}
-                    className="px-4 py-2 rounded-xl text-xs font-bold text-white bg-[#3dabab] hover:bg-[#329696] transition-all shadow-[0_0_15px_rgba(61,171,171,0.4)] flex items-center gap-1.5 cursor-pointer"
+                    className="px-4 py-2 rounded-xl text-xs font-bold text-white bg-[#3dabab] hover:bg-[#329696] transition-colors shadow-sm flex items-center gap-1.5 cursor-pointer"
                   >
                     <span>View Keynote Profile (Pop-up)</span>
                     <ArrowRight className="w-3.5 h-3.5" />
@@ -526,7 +526,7 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
                       className="w-full h-full object-cover group-hover/m:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent opacity-80" />
-                    <span className="absolute top-2 left-2 text-[10px] font-bold px-2.5 py-0.5 rounded-md bg-[#0f766e] text-white border border-[#3dabab]/40 shadow-xs">
+                    <span className="absolute top-2 left-2 text-[10px] font-bold px-2 py-0.5 rounded bg-[#0f766e] text-white">
                       Spotlight Gala
                     </span>
                     <span className="absolute bottom-2 right-2 text-white/80 group-hover/m:text-white p-1 rounded-lg bg-black/60">
@@ -559,7 +559,7 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
                       className="w-full h-full object-cover group-hover/m:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent opacity-80" />
-                    <span className="absolute top-2 left-2 text-[10px] font-bold px-2 py-0.5 rounded bg-[#3dabab] text-white">
+                    <span className="absolute top-2 left-2 text-[10px] font-bold px-2 py-0.5 rounded bg-stone-700 text-white">
                       Junior Communicators
                     </span>
                     <span className="absolute bottom-2 right-2 text-white/80 group-hover/m:text-white p-1 rounded-lg bg-black/60">
@@ -839,10 +839,10 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
         )}
 
         {/* FEATURED FOUNDER VIDEO BROADCAST PLAYER (YOUTUBE READY) */}
-        <div className="mb-16 rounded-2xl bg-stone-950 text-white border border-stone-800 shadow-2xl overflow-hidden">
+        <div id="broadcast-player" className="mb-16 rounded-2xl bg-stone-950 text-white border border-stone-800 shadow-2xl overflow-hidden">
           <div className="p-4 sm:p-5 border-b border-stone-800 bg-stone-900/90 flex flex-wrap items-center justify-between gap-4">
             <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-xl bg-[#3dabab]/20 text-[#3dabab] border border-[#3dabab]/30 flex items-center justify-center">
+              <div className="w-8 h-8 rounded-lg bg-[#3dabab]/20 text-[#3dabab] flex items-center justify-center">
                 <VideoIcon className="w-4 h-4" />
               </div>
               <div>
@@ -856,11 +856,11 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
             </div>
 
             <div className="flex items-center gap-2">
-              <span className="px-2.5 py-1 rounded-lg text-xs font-semibold bg-[#3dabab]/20 text-[#4fd1d1] border border-[#3dabab]/30 flex items-center gap-1.5 shadow-xs">
-                <span className="w-2 h-2 rounded-full bg-[#4fd1d1] animate-pulse" />
+              <span className="px-2.5 py-1 rounded text-xs font-semibold bg-[#3dabab]/20 text-[#3dabab] border border-[#3dabab]/30 flex items-center gap-1.5">
+                <span className="w-2 h-2 rounded-full bg-[#3dabab] animate-pulse" />
                 <span>1080p Full HD</span>
               </span>
-              <span className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium bg-stone-800 text-stone-300 border border-stone-700">
+              <span className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded text-xs font-medium bg-stone-800 text-stone-300 border border-stone-700">
                 Official YouTube Broadcast
               </span>
             </div>
@@ -929,39 +929,39 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
         </div>
 
         {/* Lead Quote from Founder Sreela Mitra */}
-        <div className="mb-16 bg-gradient-to-br from-[#f2f9f9] to-stone-50 rounded-2xl p-6 sm:p-10 border border-[#3dabab]/30 relative overflow-hidden shadow-sm">
+        <div className="mb-16 bg-gradient-to-br from-[#f2f9f9] to-stone-50 dark:from-[#082226] dark:to-[#061517] rounded-2xl p-6 sm:p-10 border border-[#3dabab]/30 relative overflow-hidden shadow-xs">
           <div className="absolute -right-6 -bottom-6 text-[#3dabab]/10 pointer-events-none">
             <Quote className="w-48 h-48" />
           </div>
 
           <div className="relative z-10 max-w-4xl space-y-4">
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#3dabab]">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1f5e5e] dark:text-[#4fd1d1]">
               <Sparkles className="w-4 h-4 text-[#3dabab]" />
               <span>Key Insight from the Video — Mrs. Sreela Mitra</span>
             </div>
 
-            <blockquote className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-stone-900 font-display leading-snug">
-              &ldquo;We don&apos;t teach only public speaking and debating. They are very important ingredients of communication. At SpeakSmart, we try to teach communication more as a <span className="text-[#3dabab] underline decoration-[#3dabab]/40 underline-offset-4">life skill</span>.&rdquo;
+            <blockquote className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-stone-900 dark:text-white font-display leading-snug">
+              &ldquo;We don&apos;t teach only public speaking and debating. They are very important ingredients of communication. At SpeakSmart, we try to teach communication more as a <span className="text-[#1f5e5e] dark:text-[#4fd1d1] underline decoration-[#3dabab] underline-offset-4">life skill</span>.&rdquo;
             </blockquote>
 
-            <p className="text-sm sm:text-base text-stone-700 leading-relaxed font-sans pt-2">
+            <p className="text-sm sm:text-base text-stone-700 dark:text-stone-300 leading-relaxed font-sans pt-2">
               &ldquo;When a child comes to SpeakSmart and a few years later you meet them, they should be able to handle not only a debate or a stage speech — they should be able to navigate a business negotiation, ace an interview, persuade their mother for time with friends, or tell a story in a way that people stop and genuinely listen. Effective communication helps you not only focus on your goals, but ultimately optimize life no matter what qualifications you hold.&rdquo;
             </p>
 
-            <div className="pt-2 flex items-center justify-between flex-wrap gap-4 border-t border-stone-200/80">
+            <div className="pt-3 flex items-center justify-between flex-wrap gap-4 border-t border-stone-200/80 dark:border-stone-700/80">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-[#1f5e5e] text-white flex items-center justify-center font-bold font-display text-base shadow-sm">
+                <div className="w-10 h-10 rounded-full bg-[#1f5e5e] text-white flex items-center justify-center font-bold font-display text-base">
                   SM
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold text-stone-900">Mrs. Sreela Mitra</h4>
-                  <p className="text-xs text-stone-500 font-medium">Founder &amp; Director, SpeakSmart Centre for Communication</p>
+                  <h4 className="text-sm font-bold text-stone-900 dark:text-white">Mrs. Sreela Mitra</h4>
+                  <p className="text-xs text-stone-500 dark:text-stone-400 font-medium">Founder &amp; Director, SpeakSmart Centre for Communication</p>
                 </div>
               </div>
 
               <button
                 onClick={() => jumpToChapter(0)}
-                className="text-xs font-bold text-[#1f5e5e] hover:text-[#3dabab] hover:underline flex items-center gap-1.5 cursor-pointer"
+                className="text-xs font-bold text-[#1f5e5e] dark:text-[#4fd1d1] hover:underline flex items-center gap-1.5 cursor-pointer"
               >
                 <Play className="w-3.5 h-3.5 fill-current" />
                 <span>Watch Video from Beginning</span>
@@ -971,13 +971,13 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
         </div>
 
         {/* Section Navigation Tabs Linked to Key Concepts */}
-        <div className="flex flex-wrap border-b border-stone-200 mb-12 gap-2">
+        <div className="flex flex-wrap border-b border-stone-200 dark:border-stone-800 mb-12 gap-2">
           <button
             onClick={() => setActiveTab('philosophy')}
             className={`pb-3 px-4 text-sm font-bold transition-all border-b-2 cursor-pointer flex items-center gap-2 ${
               activeTab === 'philosophy'
-                ? 'border-[#3dabab] text-[#1f5e5e]'
-                : 'border-transparent text-stone-500 hover:text-stone-900'
+                ? 'border-[#3dabab] text-[#1f5e5e] dark:text-[#4fd1d1]'
+                : 'border-transparent text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-white'
             }`}
           >
             <Target className="w-4 h-4" />
@@ -988,8 +988,8 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
             onClick={() => setActiveTab('fourCs')}
             className={`pb-3 px-4 text-sm font-bold transition-all border-b-2 cursor-pointer flex items-center gap-2 ${
               activeTab === 'fourCs'
-                ? 'border-[#3dabab] text-[#1f5e5e]'
-                : 'border-transparent text-stone-500 hover:text-stone-900'
+                ? 'border-[#3dabab] text-[#1f5e5e] dark:text-[#4fd1d1]'
+                : 'border-transparent text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-white'
             }`}
           >
             <HeartHandshake className="w-4 h-4" />
@@ -1000,8 +1000,8 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
             onClick={() => setActiveTab('formats')}
             className={`pb-3 px-4 text-sm font-bold transition-all border-b-2 cursor-pointer flex items-center gap-2 ${
               activeTab === 'formats'
-                ? 'border-[#3dabab] text-[#1f5e5e]'
-                : 'border-transparent text-stone-500 hover:text-stone-900'
+                ? 'border-[#3dabab] text-[#1f5e5e] dark:text-[#4fd1d1]'
+                : 'border-transparent text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-white'
             }`}
           >
             <Tv className="w-4 h-4" />
@@ -1012,8 +1012,8 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
             onClick={() => setActiveTab('classroom')}
             className={`pb-3 px-4 text-sm font-bold transition-all border-b-2 cursor-pointer flex items-center gap-2 ${
               activeTab === 'classroom'
-                ? 'border-[#3dabab] text-[#1f5e5e]'
-                : 'border-transparent text-stone-500 hover:text-stone-900'
+                ? 'border-[#3dabab] text-[#1f5e5e] dark:text-[#4fd1d1]'
+                : 'border-transparent text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-white'
             }`}
           >
             <Users className="w-4 h-4" />
@@ -1026,54 +1026,54 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
           <div className="space-y-12 animate-fadeIn">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
               <div className="lg:col-span-7 space-y-6">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#3dabab] bg-[#f2f9f9] px-3 py-1 rounded-full border border-[#3dabab]/20">
+                <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#1f5e5e] dark:text-[#4fd1d1] bg-[#ebf7f7] dark:bg-[#0d272b] px-3 py-1 rounded-full">
                   Beyond The Traditional Podium
                 </span>
-                <h3 className="text-2xl sm:text-3xl font-extrabold text-stone-950 font-display leading-tight">
+                <h3 className="text-2xl sm:text-3xl font-extrabold text-stone-950 dark:text-white font-display leading-tight">
                   Why Public Speaking Alone is Not Enough
                 </h3>
-                <p className="text-stone-700 leading-relaxed">
+                <p className="text-stone-700 dark:text-stone-300 leading-relaxed">
                   Traditional institutes treat public speaking as a theatrical performance — memorizing a script, standing behind a wooden rostrum, and projecting for applause. But Sreela Mitra explains that real life demands something far more versatile:
                 </p>
                 
                 <div className="space-y-4">
-                  <div className="p-4 rounded-xl bg-stone-50 border border-stone-200">
-                    <h4 className="text-sm font-bold text-stone-900 flex items-center gap-2">
+                  <div className="p-4 rounded-xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800">
+                    <h4 className="text-sm font-bold text-stone-900 dark:text-white flex items-center gap-2">
                       <CheckCircle2 className="w-4 h-4 text-[#3dabab]" />
                       Communication Across Diverse Formats
                     </h4>
-                    <p className="text-xs text-stone-600 mt-1 leading-relaxed">
+                    <p className="text-xs text-stone-600 dark:text-stone-300 mt-1 leading-relaxed">
                       Whether facing a television reporter who gives you 15 seconds, a boardroom negotiation, an activist campaign, or an everyday family discussion — our students learn how to read the context and calibrate their delivery instantly.
                     </p>
                   </div>
 
-                  <div className="p-4 rounded-xl bg-stone-50 border border-stone-200">
-                    <h4 className="text-sm font-bold text-stone-900 flex items-center gap-2">
+                  <div className="p-4 rounded-xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800">
+                    <h4 className="text-sm font-bold text-stone-900 dark:text-white flex items-center gap-2">
                       <CheckCircle2 className="w-4 h-4 text-[#3dabab]" />
                       Goal-Focused Outcomes
                     </h4>
-                    <p className="text-xs text-stone-600 mt-1 leading-relaxed">
+                    <p className="text-xs text-stone-600 dark:text-stone-300 mt-1 leading-relaxed">
                       It is not about proving you are right; it is about achieving your desired objective while preserving human trust and mutual respect.
                     </p>
                   </div>
 
-                  <div className="p-4 rounded-xl bg-stone-50 border border-stone-200">
-                    <h4 className="text-sm font-bold text-stone-900 flex items-center gap-2">
+                  <div className="p-4 rounded-xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800">
+                    <h4 className="text-sm font-bold text-stone-900 dark:text-white flex items-center gap-2">
                       <CheckCircle2 className="w-4 h-4 text-[#3dabab]" />
                       Lifelong Career &amp; Personal Optimization
                     </h4>
-                    <p className="text-xs text-stone-600 mt-1 leading-relaxed">
+                    <p className="text-xs text-stone-600 dark:text-stone-300 mt-1 leading-relaxed">
                       Two doctors or two business executives can have the exact same academic pedigree. Ten years later, their trajectories diverge entirely based on how they converse with patients, inspire employees, and communicate with stakeholders.
                     </p>
                   </div>
                 </div>
 
-                <div className="pt-2 flex items-center gap-4">
+                <div className="pt-2 flex flex-wrap items-center gap-4">
                   <a
                     href="https://forms.gle/amSFYJ7xTY1oi97u8"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-6 py-3 text-sm font-bold text-white bg-[#3dabab] hover:bg-[#329696] rounded-md shadow-sm transition-all cursor-pointer inline-flex items-center gap-2"
+                    className="px-6 py-3 text-sm font-bold text-white bg-[#3dabab] hover:bg-[#329696] rounded-md shadow-xs transition-colors cursor-pointer inline-flex items-center gap-2"
                   >
                     <span>Enroll in SpeakSmart Cohort</span>
                     <ExternalLink className="w-4 h-4" />
@@ -1083,7 +1083,7 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
                       setActiveTab('fourCs');
                       jumpToChapter(66);
                     }}
-                    className="px-5 py-3 text-sm font-bold text-[#1f5e5e] hover:text-[#3dabab] border border-stone-300 rounded-md transition-colors cursor-pointer bg-white flex items-center gap-1.5"
+                    className="px-5 py-3 text-sm font-bold text-stone-700 dark:text-stone-200 hover:bg-stone-100 dark:hover:bg-stone-800 border border-stone-300 dark:border-stone-700 rounded-md transition-colors cursor-pointer bg-white dark:bg-stone-900 flex items-center gap-1.5"
                   >
                     <span>Play Chapter 2: The 4 C&apos;s</span>
                     <Play className="w-3.5 h-3.5 fill-current" />
@@ -1092,9 +1092,9 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
               </div>
 
               {/* Real World Case Illustration: The Doctor & Business Case */}
-              <div className="lg:col-span-5 bg-gradient-to-br from-stone-900 to-stone-950 text-white p-7 sm:p-8 rounded-2xl shadow-xl space-y-6">
+              <div className="lg:col-span-5 bg-gradient-to-br from-stone-900 to-stone-950 text-white p-7 sm:p-8 rounded-2xl shadow-xl space-y-6 border border-stone-800">
                 <div className="flex items-center justify-between border-b border-stone-800 pb-4">
-                  <span className="text-xs font-mono uppercase tracking-wider text-[#3dabab]">Case Study from Video</span>
+                  <span className="text-xs font-mono uppercase tracking-wider text-stone-400">Case Study from Video</span>
                   <button
                     onClick={() => jumpToChapter(296)}
                     className="text-[11px] text-[#3dabab] hover:underline flex items-center gap-1 cursor-pointer"
@@ -1112,7 +1112,7 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
                   &ldquo;Take two doctors or two businessmen, equally qualified and owning equally big enterprises. These two individuals may possess identical technical skill sets. But if one is unable to communicate with empathy to patients, manage hospital leadership, or articulate a shared vision to their staff — where will their careers stand in 10 years?&rdquo;
                 </p>
 
-                <div className="p-4 rounded-xl bg-stone-800/60 border border-stone-700/60 space-y-2">
+                <div className="p-4 rounded-xl bg-stone-800/60 border border-stone-700 space-y-2">
                   <div className="text-xs font-bold text-[#3dabab] uppercase tracking-wider">
                     The SpeakSmart Takeaway
                   </div>
@@ -1129,59 +1129,59 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
         {activeTab === 'fourCs' && (
           <div className="space-y-12 animate-fadeIn">
             <div className="max-w-3xl space-y-4">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#3dabab] bg-[#f2f9f9] px-3 py-1 rounded-full border border-[#3dabab]/20">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#1f5e5e] dark:text-[#4fd1d1] bg-[#ebf7f7] dark:bg-[#0d272b] px-3 py-1 rounded-full">
                 Foundational Architecture · Discussed at 01:06
               </span>
-              <h3 className="text-2xl sm:text-3xl font-extrabold text-stone-950 font-display">
+              <h3 className="text-2xl sm:text-3xl font-extrabold text-stone-950 dark:text-white font-display">
                 The 4 C&apos;s of Communication — And Why Connectivity is Crown
               </h3>
-              <p className="text-stone-700 text-sm leading-relaxed">
+              <p className="text-stone-700 dark:text-stone-300 text-sm leading-relaxed">
                 In communication theory, experts cite the Four C&apos;s: <strong>Confidence</strong>, <strong>Clarity</strong>, <strong>Content</strong>, and <strong>Connectivity</strong>. When asked which is the most critical, most say &quot;all of them.&quot; But at SpeakSmart, Founder Sreela Mitra explains that <strong>Connectivity</strong> is paramount:
               </p>
             </div>
 
             {/* 4 Cards Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-              <div className="p-6 rounded-2xl bg-stone-50 border border-stone-200 space-y-3">
-                <div className="w-10 h-10 rounded-xl bg-stone-200 text-stone-800 flex items-center justify-center font-bold text-base font-display">
+              <div className="p-6 rounded-2xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 space-y-3">
+                <div className="w-10 h-10 rounded-lg bg-stone-200 dark:bg-stone-800 text-stone-900 dark:text-white flex items-center justify-center font-bold text-base font-display">
                   1
                 </div>
-                <h4 className="text-base font-bold text-stone-900">Confidence</h4>
-                <p className="text-xs text-stone-600 leading-relaxed">
+                <h4 className="text-base font-bold text-stone-900 dark:text-white">Confidence</h4>
+                <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
                   Stepping up without fear, projecting your voice, and holding your ground when entering any room.
                 </p>
               </div>
 
-              <div className="p-6 rounded-2xl bg-stone-50 border border-stone-200 space-y-3">
-                <div className="w-10 h-10 rounded-xl bg-stone-200 text-stone-800 flex items-center justify-center font-bold text-base font-display">
+              <div className="p-6 rounded-2xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 space-y-3">
+                <div className="w-10 h-10 rounded-lg bg-stone-200 dark:bg-stone-800 text-stone-900 dark:text-white flex items-center justify-center font-bold text-base font-display">
                   2
                 </div>
-                <h4 className="text-base font-bold text-stone-900">Clarity</h4>
-                <p className="text-xs text-stone-600 leading-relaxed">
+                <h4 className="text-base font-bold text-stone-900 dark:text-white">Clarity</h4>
+                <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
                   Structuring thoughts cleanly so the listener grasps your meaning without confusion or ambiguity.
                 </p>
               </div>
 
-              <div className="p-6 rounded-2xl bg-stone-50 border border-stone-200 space-y-3">
-                <div className="w-10 h-10 rounded-xl bg-stone-200 text-stone-800 flex items-center justify-center font-bold text-base font-display">
+              <div className="p-6 rounded-2xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 space-y-3">
+                <div className="w-10 h-10 rounded-lg bg-stone-200 dark:bg-stone-800 text-stone-900 dark:text-white flex items-center justify-center font-bold text-base font-display">
                   3
                 </div>
-                <h4 className="text-base font-bold text-stone-900">Content</h4>
-                <p className="text-xs text-stone-600 leading-relaxed">
+                <h4 className="text-base font-bold text-stone-900 dark:text-white">Content</h4>
+                <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
                   Having substantive logic, real examples, research, and purposeful talking points ready to share.
                 </p>
               </div>
 
               {/* 4th C Highlight: CONNECTIVITY */}
-              <div className="p-6 rounded-2xl bg-[#f2f9f9] border-2 border-[#3dabab] space-y-3 shadow-md relative">
-                <div className="absolute -top-3 right-4 bg-[#3dabab] text-white text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full">
+              <div className="p-6 rounded-2xl bg-[#f2f9f9] dark:bg-[#0c262a] border-2 border-[#3dabab] space-y-3 shadow-md relative">
+                <div className="absolute -top-3 right-4 bg-[#3dabab] text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full">
                   The Core Differentiator
                 </div>
-                <div className="w-10 h-10 rounded-xl bg-[#3dabab] text-white flex items-center justify-center font-bold text-base font-display">
+                <div className="w-10 h-10 rounded-lg bg-[#3dabab] text-white flex items-center justify-center font-bold text-base font-display">
                   4
                 </div>
-                <h4 className="text-base font-bold text-[#1f5e5e]">Connectivity</h4>
-                <p className="text-xs text-stone-700 leading-relaxed">
+                <h4 className="text-base font-bold text-[#1f5e5e] dark:text-[#4fd1d1]">Connectivity</h4>
+                <p className="text-xs text-stone-700 dark:text-stone-200 leading-relaxed">
                   Sensing the listener&apos;s emotional state, understanding their bandwidth, and focusing on the human connection to fulfill your real end objective.
                 </p>
               </div>
@@ -1189,9 +1189,9 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
 
             {/* Sreela Mitra's Two Practical Examples from the Video */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-6">
-              <div className="p-6 rounded-2xl bg-white border border-stone-300 shadow-sm space-y-4">
+              <div className="p-6 rounded-2xl bg-white dark:bg-[#0c2024]/90 border border-stone-300 dark:border-stone-700 shadow-xs space-y-4">
                 <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-2 text-xs font-bold text-[#1f5e5e] uppercase tracking-wider">
+                  <div className="flex items-center gap-2 text-xs font-bold text-[#1f5e5e] dark:text-[#4fd1d1] uppercase tracking-wider">
                     <span>Example 1</span>
                     <span>·</span>
                     <span>The Parent-Child Conversation</span>
@@ -1204,17 +1204,17 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
                     <span>Watch at 01:52</span>
                   </button>
                 </div>
-                <h4 className="text-lg font-bold text-stone-900 font-display">
+                <h4 className="text-lg font-bold text-stone-900 dark:text-white font-display">
                   When Confidence &amp; Clarity Fail Without Connectivity
                 </h4>
-                <p className="text-xs text-stone-600 leading-relaxed">
+                <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
                   &ldquo;Your daughter comes home from school. You are confident. You are clear. Your content is in place because you know exactly what tasks you require her to do. But if you have not factored in that she had a terrible day, messed up a test, or didn&apos;t get picked for a school team — and you try to instruct her with great clarity at that exact moment — she won&apos;t listen. Connectivity means recognizing the human on the other side before speaking.&rdquo;
                 </p>
               </div>
 
-              <div className="p-6 rounded-2xl bg-white border border-stone-300 shadow-sm space-y-4">
+              <div className="p-6 rounded-2xl bg-white dark:bg-[#0c2024]/90 border border-stone-300 dark:border-stone-700 shadow-xs space-y-4">
                 <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-2 text-xs font-bold text-[#1f5e5e] uppercase tracking-wider">
+                  <div className="flex items-center gap-2 text-xs font-bold text-[#1f5e5e] dark:text-[#4fd1d1] uppercase tracking-wider">
                     <span>Example 2</span>
                     <span>·</span>
                     <span>The Undermarked Test</span>
@@ -1227,10 +1227,10 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
                     <span>Watch at 03:50</span>
                   </button>
                 </div>
-                <h4 className="text-lg font-bold text-stone-900 font-display">
+                <h4 className="text-lg font-bold text-stone-900 dark:text-white font-display">
                   Objective-Focused vs. Ego-Driven Speech
                 </h4>
-                <p className="text-xs text-stone-600 leading-relaxed">
+                <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
                   &ldquo;A student gets 4 out of 10 while classmates get 8 or 10 for similar work. You could barge up to the teacher and say: &apos;Look, this is not correct, you marked me wrongly.&apos; But is your ultimate objective to prove she is wrong, or to actually have your marks re-evaluated? If your goal is the marks, you observe her mood first, approach with respect, ask her to guide you through your answers, and achieve the true result.&rdquo;
                 </p>
               </div>
@@ -1242,85 +1242,84 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
         {activeTab === 'formats' && (
           <div className="space-y-12 animate-fadeIn">
             <div className="max-w-3xl space-y-4">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#3dabab] bg-[#f2f9f9] px-3 py-1 rounded-full border border-[#3dabab]/20">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#1f5e5e] dark:text-[#4fd1d1] bg-[#ebf7f7] dark:bg-[#0d272b] px-3 py-1 rounded-full">
                 Complete Spectrum Training · Discussed at 05:58
               </span>
-              <h3 className="text-2xl sm:text-3xl font-extrabold text-stone-950 font-display">
+              <h3 className="text-2xl sm:text-3xl font-extrabold text-stone-950 dark:text-white font-display">
                 Preparing for Every Real-World Format
               </h3>
-              <p className="text-stone-700 text-sm leading-relaxed">
+              <p className="text-stone-700 dark:text-stone-300 text-sm leading-relaxed">
                 At SpeakSmart, we don&apos;t practice only one rigid style. Each format has its own distinct end objective, psychological rulebook, and audience dynamic:
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              <div className="p-6 rounded-2xl bg-stone-50 border border-stone-200 space-y-3 hover:border-[#3dabab] transition-all">
-                <div className="w-10 h-10 rounded-xl bg-[#3dabab]/10 text-[#3dabab] flex items-center justify-center">
+              <div className="p-6 rounded-2xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 space-y-3 hover:border-[#3dabab] transition-colors">
+                <div className="w-10 h-10 rounded-lg bg-[#3dabab]/10 text-[#3dabab] flex items-center justify-center">
                   <Scale className="w-5 h-5" />
                 </div>
-                <h4 className="text-base font-bold text-stone-900 font-display">Formal Debating</h4>
-                <p className="text-xs text-stone-600 leading-relaxed">
+                <h4 className="text-base font-bold text-stone-900 dark:text-white font-display">Formal Debating</h4>
+                <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
                   <strong>End Objective:</strong> Persuade the audience with rigorous logic, construct substantive arguments, and respectfully rebut opponent fallacies.
                 </p>
               </div>
 
-              <div className="p-6 rounded-2xl bg-stone-50 border border-stone-200 space-y-3 hover:border-[#3dabab] transition-all">
-                <div className="w-10 h-10 rounded-xl bg-[#3dabab]/10 text-[#3dabab] flex items-center justify-center">
+              <div className="p-6 rounded-2xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 space-y-3 hover:border-[#3dabab] transition-colors">
+                <div className="w-10 h-10 rounded-lg bg-[#3dabab]/10 text-[#3dabab] flex items-center justify-center">
                   <Tv className="w-5 h-5" />
                 </div>
-                <h4 className="text-base font-bold text-stone-900 font-display">TV &amp; Media Soundbites</h4>
-                <p className="text-xs text-stone-600 leading-relaxed">
+                <h4 className="text-base font-bold text-stone-900 dark:text-white font-display">TV &amp; Media Soundbites</h4>
+                <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
                   <strong>End Objective:</strong> Speak in short, crisp, attractive soundbites. People on TV have short bandwidth — if you ramble, viewers switch the channel.
                 </p>
               </div>
 
-              <div className="p-6 rounded-2xl bg-stone-50 border border-stone-200 space-y-3 hover:border-[#3dabab] transition-all">
-                <div className="w-10 h-10 rounded-xl bg-[#3dabab]/10 text-[#3dabab] flex items-center justify-center">
+              <div className="p-6 rounded-2xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 space-y-3 hover:border-[#3dabab] transition-colors">
+                <div className="w-10 h-10 rounded-lg bg-[#3dabab]/10 text-[#3dabab] flex items-center justify-center">
                   <Users className="w-5 h-5" />
                 </div>
-                <h4 className="text-base font-bold text-stone-900 font-display">Panel Discussions</h4>
-                <p className="text-xs text-stone-600 leading-relaxed">
+                <h4 className="text-base font-bold text-stone-900 dark:text-white font-display">Panel Discussions</h4>
+                <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
                   <strong>End Objective:</strong> Radiate authenticity. Weave grounded life experiences, listen actively to co-panelists, and enrich the conversation.
                 </p>
               </div>
 
-              <div className="p-6 rounded-2xl bg-stone-50 border border-stone-200 space-y-3 hover:border-[#3dabab] transition-all">
-                <div className="w-10 h-10 rounded-xl bg-[#3dabab]/10 text-[#3dabab] flex items-center justify-center">
+              <div className="p-6 rounded-2xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 space-y-3 hover:border-[#3dabab] transition-colors">
+                <div className="w-10 h-10 rounded-lg bg-[#3dabab]/10 text-[#3dabab] flex items-center justify-center">
                   <BookOpen className="w-5 h-5" />
                 </div>
-                <h4 className="text-base font-bold text-stone-900 font-display">Engaging Storytelling</h4>
-                <p className="text-xs text-stone-600 leading-relaxed">
+                <h4 className="text-base font-bold text-stone-900 dark:text-white font-display">Engaging Storytelling</h4>
+                <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
                   <strong>End Objective:</strong> Build narrative tension and graphic imagery so that every listener leans in, hangs on your words, and stays excited.
                 </p>
               </div>
 
-              <div className="p-6 rounded-2xl bg-stone-50 border border-stone-200 space-y-3 hover:border-[#3dabab] transition-all">
-                <div className="w-10 h-10 rounded-xl bg-[#3dabab]/10 text-[#3dabab] flex items-center justify-center">
+              <div className="p-6 rounded-2xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 space-y-3 hover:border-[#3dabab] transition-colors">
+                <div className="w-10 h-10 rounded-lg bg-[#3dabab]/10 text-[#3dabab] flex items-center justify-center">
                   <MessageSquare className="w-5 h-5" />
                 </div>
-                <h4 className="text-base font-bold text-stone-900 font-display">Interpersonal Conversation</h4>
-                <p className="text-xs text-stone-600 leading-relaxed">
+                <h4 className="text-base font-bold text-stone-900 dark:text-white font-display">Interpersonal Conversation</h4>
+                <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
                   <strong>End Objective:</strong> Give the other person the genuine feeling: &quot;I understand your point of view, even if I don&apos;t entirely agree with you.&quot;
                 </p>
               </div>
 
-              <div className="p-6 rounded-2xl bg-stone-50 border border-stone-200 space-y-3 hover:border-[#3dabab] transition-all">
-                <div className="w-10 h-10 rounded-xl bg-[#3dabab]/10 text-[#3dabab] flex items-center justify-center">
+              <div className="p-6 rounded-2xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 space-y-3 hover:border-[#3dabab] transition-colors">
+                <div className="w-10 h-10 rounded-lg bg-[#3dabab]/10 text-[#3dabab] flex items-center justify-center">
                   <Target className="w-5 h-5" />
                 </div>
-                <h4 className="text-base font-bold text-stone-900 font-display">Negotiations &amp; Interviews</h4>
-                <p className="text-xs text-stone-600 leading-relaxed">
+                <h4 className="text-base font-bold text-stone-900 dark:text-white font-display">Negotiations &amp; Interviews</h4>
+                <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
                   <strong>End Objective:</strong> Articulate your worth, persuade decision-makers, and negotiate terms with emotional maturity and clarity.
                 </p>
               </div>
             </div>
 
             {/* Sreela Mitra's Definition of Vocabulary */}
-            <div className="p-6 sm:p-8 rounded-2xl bg-[#f2f9f9] border border-[#3dabab]/40 space-y-3">
-              <div className="flex items-center justify-between">
-                <h4 className="text-lg font-bold text-stone-900 font-display flex items-center gap-2">
-                  <Sparkles className="w-5 h-5 text-[#3dabab]" />
-                  <span>What &quot;Vocabulary&quot; Truly Means at SpeakSmart</span>
+            <div className="p-6 sm:p-8 rounded-2xl bg-[#f2f9f9] dark:bg-[#0c262a] border border-[#3dabab]/40 space-y-3">
+              <div className="flex items-center justify-between flex-wrap gap-2">
+                <h4 className="text-lg font-bold text-stone-900 dark:text-white font-display">
+                  What &quot;Vocabulary&quot; Truly Means at SpeakSmart
                 </h4>
                 <button
                   onClick={() => jumpToChapter(395)}
@@ -1330,7 +1329,7 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
                   <span>Hear at 06:35</span>
                 </button>
               </div>
-              <p className="text-stone-700 text-xs sm:text-sm leading-relaxed">
+              <p className="text-stone-700 dark:text-stone-200 text-xs sm:text-sm leading-relaxed">
                 &ldquo;Vocabulary for us means something completely different from how it is commonly understood. Vocabulary doesn&apos;t mean just memorizing very big, pretentious words that people don&apos;t understand. Vocabulary simply means to speak in a way that your communication is effective — having a keen sense of your audience, speaking to their understanding, modifying your speech, being graphic, and grabbing attention.&rdquo;
               </p>
             </div>
@@ -1341,13 +1340,13 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
         {activeTab === 'classroom' && (
           <div className="space-y-12 animate-fadeIn">
             <div className="max-w-3xl space-y-4">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#3dabab] bg-[#f2f9f9] px-3 py-1 rounded-full border border-[#3dabab]/20">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#1f5e5e] dark:text-[#4fd1d1] bg-[#ebf7f7] dark:bg-[#0d272b] px-3 py-1 rounded-full">
                 Action-Oriented Pedagogy · Discussed at 07:19
               </span>
-              <h3 className="text-2xl sm:text-3xl font-extrabold text-stone-950 font-display">
+              <h3 className="text-2xl sm:text-3xl font-extrabold text-stone-950 dark:text-white font-display">
                 How SpeakSmart Classes Actually Work
               </h3>
-              <p className="text-stone-700 text-sm leading-relaxed">
+              <p className="text-stone-700 dark:text-stone-300 text-sm leading-relaxed">
                 In the video, Sreela Mitra answers the two most common questions parents ask: <em>&quot;What is your student-teacher ratio?&quot;</em> and <em>&quot;Do you give homework?&quot;</em>
               </p>
             </div>
@@ -1355,27 +1354,27 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
               {/* Left Column: 10:1 Ratio & The Football Analogy */}
               <div className="lg:col-span-6 space-y-6">
-                <div className="p-6 rounded-2xl bg-white border border-stone-200 shadow-sm space-y-4">
+                <div className="p-6 rounded-2xl bg-white dark:bg-[#0c2024]/90 border border-stone-200 dark:border-stone-800 shadow-xs space-y-4">
                   <div className="flex items-center gap-3">
                     <div className="w-12 h-12 rounded-xl bg-[#3dabab] text-white flex items-center justify-center font-bold text-lg font-display">
                       10:1
                     </div>
                     <div>
-                      <h4 className="text-base font-bold text-stone-900 font-display">
+                      <h4 className="text-base font-bold text-stone-900 dark:text-white font-display">
                         10 Students to 1 Teacher Ratio
                       </h4>
-                      <p className="text-xs text-[#1f5e5e] font-semibold">Often with multiple instructors in the room</p>
+                      <p className="text-xs text-[#3dabab] font-semibold">Often with multiple instructors in the room</p>
                     </div>
                   </div>
 
-                  <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                  <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-300 leading-relaxed">
                     Our class strength is kept around 10 students per teacher. Our primary objective is to make sure that <strong>every single class, every student is given the opportunity to speak</strong>.
                   </p>
 
                   {/* Sreela Mitra's Football Metaphor */}
-                  <div className="p-4 rounded-xl bg-stone-50 border border-stone-200 space-y-2">
+                  <div className="p-4 rounded-xl bg-stone-50 dark:bg-stone-900 border border-stone-200 dark:border-stone-800 space-y-2">
                     <div className="flex items-center justify-between">
-                      <div className="flex items-center gap-2 text-xs font-bold text-stone-900 font-display">
+                      <div className="flex items-center gap-2 text-xs font-bold text-stone-900 dark:text-white font-display">
                         <span>⚽ The Football Metaphor</span>
                       </div>
                       <button
@@ -1386,21 +1385,21 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
                         <span>Watch at 07:54</span>
                       </button>
                     </div>
-                    <p className="text-xs text-stone-700 italic leading-relaxed">
+                    <p className="text-xs text-stone-700 dark:text-stone-300 italic leading-relaxed">
                       &ldquo;Imagine if I was trying to teach you football. I took a ball, showed it to you, did 10 demonstrations, and explained the entire rulebook. Would you actually learn football till you kicked the ball yourself? Similarly, even if we encapsulated all the rules, no student is going to learn until they participate in the process.&rdquo;
                     </p>
                   </div>
                 </div>
 
-                <div className="p-6 rounded-2xl bg-white border border-stone-200 shadow-sm space-y-3">
-                  <div className="flex items-center gap-2 text-xs font-bold text-[#1f5e5e] uppercase tracking-wider">
+                <div className="p-6 rounded-2xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 space-y-3">
+                  <div className="flex items-center gap-2 text-xs font-bold text-[#1f5e5e] dark:text-[#4fd1d1] uppercase tracking-wider">
                     <VideoIcon className="w-4 h-4 text-[#3dabab]" />
                     <span>Weekly Video Sent to Parents</span>
                   </div>
-                  <h4 className="text-base font-bold text-stone-900 font-display">
+                  <h4 className="text-base font-bold text-stone-900 dark:text-white font-display">
                     Full Parental Visibility After Every Class
                   </h4>
-                  <p className="text-xs text-stone-600 leading-relaxed">
+                  <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
                     After every single class, SpeakSmart records and shares a video of the student&apos;s presentation on the class WhatsApp group. Parents have complete context into how their child is participating, growing, and mastering stage skills week over week.
                   </p>
                 </div>
@@ -1408,44 +1407,44 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
 
               {/* Right Column: No Homework & Creativity in Action */}
               <div className="lg:col-span-6 space-y-6">
-                <div className="p-6 rounded-2xl bg-white border border-stone-200 shadow-sm space-y-4">
+                <div className="p-6 rounded-2xl bg-white dark:bg-[#0c2024]/90 border border-stone-200 dark:border-stone-800 shadow-xs space-y-4">
                   <div className="flex items-center gap-3">
                     <div className="w-12 h-12 rounded-xl bg-[#1f5e5e] text-white flex items-center justify-center font-bold text-sm font-display uppercase tracking-wider">
                       Zero
                     </div>
                     <div>
-                      <h4 className="text-base font-bold text-stone-900 font-display">
+                      <h4 className="text-base font-bold text-stone-900 dark:text-white font-display">
                         We Don&apos;t Believe in Giving Homework
                       </h4>
-                      <p className="text-xs text-[#1f5e5e] font-semibold">Every class is a complete live performance workshop</p>
+                      <p className="text-xs text-[#3dabab] font-semibold">Every class is a complete live performance workshop</p>
                     </div>
                   </div>
 
-                  <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                  <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-300 leading-relaxed">
                     &ldquo;Creativity isn&apos;t born out of a vacuum. Every single class is like a live performance around a chosen topic. Students receive their structure, brainstorm, finish their speech or skit, and present right there in class.&rdquo;
                   </p>
 
                   <div className="grid grid-cols-2 gap-3 pt-2">
-                    <div className="p-3 rounded-lg bg-stone-50 border border-stone-200 text-xs">
-                      <strong className="block text-stone-900 mb-1">Debate &amp; Skits</strong>
-                      <span className="text-stone-600 text-[11px]">Creating activist campaigns &amp; advertisements.</span>
+                    <div className="p-3 rounded-lg bg-stone-50 dark:bg-stone-900 border border-stone-200 dark:border-stone-800 text-xs">
+                      <strong className="block text-stone-900 dark:text-white mb-1">Debate &amp; Skits</strong>
+                      <span className="text-stone-600 dark:text-stone-300 text-[11px]">Creating activist campaigns &amp; advertisements.</span>
                     </div>
-                    <div className="p-3 rounded-lg bg-stone-50 border border-stone-200 text-xs">
-                      <strong className="block text-stone-900 mb-1">Peer Feedback</strong>
-                      <span className="text-stone-600 text-[11px]">Students assess and critique each other respectfully.</span>
+                    <div className="p-3 rounded-lg bg-stone-50 dark:bg-stone-900 border border-stone-200 dark:border-stone-800 text-xs">
+                      <strong className="block text-stone-900 dark:text-white mb-1">Peer Feedback</strong>
+                      <span className="text-stone-600 dark:text-stone-300 text-[11px]">Students assess and critique each other respectfully.</span>
                     </div>
                   </div>
                 </div>
 
-                <div className="p-6 rounded-2xl bg-white border border-stone-200 shadow-sm space-y-3">
-                  <div className="flex items-center gap-2 text-xs font-bold text-[#1f5e5e] uppercase tracking-wider">
+                <div className="p-6 rounded-2xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 space-y-3">
+                  <div className="flex items-center gap-2 text-xs font-bold text-[#1f5e5e] dark:text-[#4fd1d1] uppercase tracking-wider">
                     <Users className="w-4 h-4 text-[#3dabab]" />
                     <span>Team Dynamics &amp; Diverse Peer Groups</span>
                   </div>
-                  <h4 className="text-base font-bold text-stone-900 font-display">
+                  <h4 className="text-base font-bold text-stone-900 dark:text-white font-display">
                     Cross-School Leadership Training
                   </h4>
-                  <p className="text-xs text-stone-600 leading-relaxed">
+                  <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
                     &ldquo;Sometimes they speak as individuals; often they speak as teams. Students from different classes, schools, and skill sets learn to manage each other, look out for teammates, and present collectively to beat other cohorts.&rdquo;
                   </p>
                 </div>
@@ -1455,7 +1454,7 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
         )}
 
         {/* Call to Action Banner */}
-        <div className="mt-16 p-8 rounded-2xl bg-stone-900 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+        <div className="mt-16 p-8 rounded-2xl bg-stone-900 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl border border-stone-800">
           <div className="space-y-2 text-center md:text-left">
             <h4 className="text-xl sm:text-2xl font-bold font-display text-white">
               Experience the SpeakSmart Method Live
@@ -1465,19 +1464,19 @@ export const WhatIsSpeakSmart: React.FC<WhatIsSpeakSmartProps> = ({
             </p>
           </div>
 
-          <div className="flex items-center gap-3 shrink-0">
+          <div className="flex flex-wrap items-center justify-center gap-3 shrink-0">
             <a
               href="https://forms.gle/amSFYJ7xTY1oi97u8"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-6 py-3 text-xs sm:text-sm font-bold text-white bg-[#3dabab] hover:bg-[#329696] rounded-md transition-all shadow-md cursor-pointer inline-flex items-center gap-2"
+              className="px-6 py-3 text-xs sm:text-sm font-bold text-white bg-[#3dabab] hover:bg-[#329696] rounded-md transition-colors shadow-sm cursor-pointer inline-flex items-center gap-2"
             >
               <span>Register for New Semester</span>
               <ExternalLink className="w-3.5 h-3.5" />
             </a>
             <button
               onClick={onNavigateAristri}
-              className="px-5 py-3 text-xs sm:text-sm font-bold text-stone-200 hover:text-white border border-stone-700 hover:border-stone-500 rounded-md transition-colors cursor-pointer bg-stone-800"
+              className="px-5 py-3 text-xs sm:text-sm font-bold text-white hover:bg-stone-800 border border-stone-700 rounded-md transition-colors cursor-pointer bg-stone-800"
             >
               What is ARISTRI™?
             </button>

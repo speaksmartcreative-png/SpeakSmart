@@ -57,14 +57,14 @@ export const NoticeBoard: React.FC<NoticeBoardProps> = ({
   };
 
   return (
-    <section id="updates" className="relative py-16 md:py-24 bg-gradient-to-b from-[#edf5f8]/85 via-[#f6fbfc]/80 to-[#eaf3f7]/85 dark:from-[#051417]/90 dark:via-[#092025]/85 dark:to-[#061619]/90 text-stone-900 dark:text-stone-100 border-b border-stone-200/80 dark:border-stone-800 overflow-hidden">
+    <section id="updates" className="relative py-16 md:py-24 bg-gradient-to-b from-[#edf5f8]/85 via-[#f6fbfc]/80 to-[#eaf3f7]/85 dark:from-[#051317]/90 dark:via-[#081d22]/85 dark:to-[#041114]/90 text-stone-900 dark:text-stone-100 border-b border-stone-200/80 dark:border-stone-800 overflow-hidden">
       {/* Ambient background glow accents */}
-      <div className="absolute top-10 right-10 w-[32rem] h-[32rem] bg-gradient-to-bl from-sky-400/20 via-[#3dabab]/15 to-transparent dark:from-sky-500/15 dark:via-teal-800/10 rounded-full blur-3xl pointer-events-none animate-aurora" />
-      <div className="absolute bottom-10 left-10 w-[30rem] h-[30rem] bg-gradient-to-tr from-[#3dabab]/20 via-teal-300/10 to-transparent dark:from-[#1f5e5e]/20 rounded-full blur-3xl pointer-events-none animate-float-slow" />
-      <div className="absolute top-1/2 left-1/3 w-80 h-80 bg-cyan-200/15 dark:bg-cyan-900/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-10 right-10 w-[32rem] h-[32rem] bg-gradient-to-bl from-[#3dabab]/20 via-sky-200/15 to-transparent dark:from-[#3dabab]/15 rounded-full blur-3xl pointer-events-none animate-aurora" />
+      <div className="absolute bottom-10 left-10 w-[30rem] h-[30rem] bg-gradient-to-tr from-[#1f5e5e]/15 via-teal-200/15 to-transparent dark:from-[#1f5e5e]/15 rounded-full blur-3xl pointer-events-none animate-float-slow" />
+      <div className="absolute top-1/2 left-1/3 w-80 h-80 bg-cyan-200/15 dark:bg-teal-900/10 rounded-full blur-3xl pointer-events-none" />
 
       {/* Stage Pattern Texture */}
-      <div className="absolute inset-0 bg-stage-pattern opacity-40 dark:opacity-60 pointer-events-none" />
+      <div className="absolute inset-0 bg-stage-pattern opacity-45 dark:opacity-60 pointer-events-none" />
 
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -85,17 +85,19 @@ export const NoticeBoard: React.FC<NoticeBoardProps> = ({
           </div>
 
           <div className="flex items-center gap-3">
-            <span className="text-xs text-stone-500 dark:text-stone-400 font-bold font-mono">Academic Term 2026 – 2027</span>
+            <span className="text-xs text-stone-600 dark:text-stone-300 font-mono">
+              Academic Term 2026 – 2027
+            </span>
           </div>
         </div>
 
         {/* If no notices are posted yet: Executive Academic Status Bulletin */}
         {NOTICES.length === 0 ? (
           <div className="bg-white/95 dark:bg-[#0c2024]/90 backdrop-blur-md rounded-2xl border border-stone-200/90 dark:border-stone-800 shadow-lg p-8 sm:p-12 text-center max-w-4xl mx-auto relative overflow-hidden">
-            {/* Top Teal Gradient Accent Bar */}
-            <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#1f5e5e] via-[#3dabab] to-[#1f5e5e]" />
+            {/* Subtle Top Teal Accent Bar */}
+            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#1f5e5e] via-[#3dabab] to-[#1f5e5e]" />
 
-            <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-[#ebf7f7] dark:bg-[#133036] border border-[#3dabab]/30 text-[#1f5e5e] dark:text-[#4fd1d1] flex items-center justify-center mx-auto mb-6 shadow-xs">
+            <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-[#ebf7f7] dark:bg-[#133036] border border-[#3dabab]/30 text-[#1f5e5e] dark:text-[#4fd1d1] flex items-center justify-center mx-auto mb-6">
               <ClipboardCheck className="w-8 h-8 sm:w-10 sm:h-10 text-[#3dabab]" />
             </div>
 
@@ -115,7 +117,7 @@ export const NoticeBoard: React.FC<NoticeBoardProps> = ({
             {/* Operational Information Cards */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-left mb-8">
               <div className="p-4 rounded-xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800">
-                <div className="flex items-center gap-2 text-xs font-bold text-[#1f5e5e] dark:text-[#4fd1d1] mb-1.5">
+                <div className="flex items-center gap-2 text-xs font-bold text-black dark:text-white mb-1.5">
                   <Calendar className="w-4 h-4 text-[#3dabab]" />
                   <span>Studio Sessions</span>
                 </div>
@@ -125,7 +127,7 @@ export const NoticeBoard: React.FC<NoticeBoardProps> = ({
               </div>
 
               <div className="p-4 rounded-xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800">
-                <div className="flex items-center gap-2 text-xs font-bold text-[#1f5e5e] dark:text-[#4fd1d1] mb-1.5">
+                <div className="flex items-center gap-2 text-xs font-bold text-black dark:text-white mb-1.5">
                   <Clock className="w-4 h-4 text-[#3dabab]" />
                   <span>Class Group Updates</span>
                 </div>
@@ -135,7 +137,7 @@ export const NoticeBoard: React.FC<NoticeBoardProps> = ({
               </div>
 
               <div className="p-4 rounded-xl bg-stone-50 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800">
-                <div className="flex items-center gap-2 text-xs font-bold text-[#1f5e5e] dark:text-[#4fd1d1] mb-1.5">
+                <div className="flex items-center gap-2 text-xs font-bold text-black dark:text-white mb-1.5">
                   <AlertCircle className="w-4 h-4 text-[#3dabab]" />
                   <span>Direct Inquiries</span>
                 </div>
@@ -151,7 +153,7 @@ export const NoticeBoard: React.FC<NoticeBoardProps> = ({
                 href="https://forms.gle/amSFYJ7xTY1oi97u8"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-6 py-2.5 rounded-lg text-xs font-bold text-white bg-[#3dabab] hover:bg-[#329696] shadow-sm transition-all cursor-pointer inline-flex items-center gap-1.5"
+                className="px-6 py-2.5 rounded-md text-xs font-bold text-white bg-[#3dabab] hover:bg-[#329696] shadow-xs transition-colors cursor-pointer inline-flex items-center gap-1.5"
               >
                 <span>Register for New Semester</span>
                 <ExternalLink className="w-3.5 h-3.5" />
@@ -160,7 +162,7 @@ export const NoticeBoard: React.FC<NoticeBoardProps> = ({
                 href="https://forms.gle/amSFYJ7xTY1oi97u8"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-5 py-2.5 rounded-lg text-xs font-bold text-[#1f5e5e] dark:text-[#4fd1d1] bg-stone-100 dark:bg-stone-800 hover:bg-stone-200 dark:hover:bg-stone-700 border border-stone-200 dark:border-stone-700 transition-all cursor-pointer inline-flex items-center gap-1.5"
+                className="px-5 py-2.5 rounded-md text-xs font-bold text-[#1f5e5e] dark:text-[#4fd1d1] bg-[#ebf7f7] dark:bg-[#0d272b] hover:bg-[#dcf2f2] dark:hover:bg-[#13363b] border border-[#3dabab]/30 transition-colors cursor-pointer inline-flex items-center gap-1.5"
               >
                 <span>Book Diagnostic Speech Evaluation</span>
                 <ExternalLink className="w-3.5 h-3.5" />
@@ -169,7 +171,7 @@ export const NoticeBoard: React.FC<NoticeBoardProps> = ({
                 href="https://wa.me/919830064596"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-5 py-2.5 rounded-lg text-xs font-bold text-stone-700 dark:text-stone-200 bg-white dark:bg-stone-900 hover:bg-stone-50 dark:hover:bg-stone-800 border border-stone-300 dark:border-stone-700 transition-all cursor-pointer"
+                className="px-5 py-2.5 rounded-md text-xs font-bold text-stone-700 dark:text-stone-200 bg-white dark:bg-stone-900 hover:bg-stone-50 dark:hover:bg-stone-800 border border-stone-300 dark:border-stone-700 transition-colors cursor-pointer"
               >
                 Contact Administration (+91 98300 64596)
               </a>

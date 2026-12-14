@@ -244,8 +244,203 @@ export const STUDENT_TESTIMONIALS: StudentTestimonial[] = [
   }
 ];
 
-// Authentic parent testimonials are in production; synthetic entries cleared
-export const PARENT_TESTIMONIALS: ParentTestimonial[] = [];
+export const PARENT_TESTIMONIALS: ParentTestimonial[] = [
+  {
+    id: 'pt-01',
+    parentRole: 'Verified Parent Review',
+    cohortContext: 'Joined in Class 3 · SpeakSmart Kolkata',
+    programEnrolled: 'SpeakSmart Junior Communicators',
+    focusTheme: 'English Fluency & Personal Mentor Attention',
+    quote: 'He joined three years ago in Class 3 when he wasn’t conversing in English. Today he is fluent, expressive, and completely free of stage fear—and I truly love the personal care and attention Sreela Ma’am gives every single child.',
+    outcomeMetric: 'Fluent Conversationalist · Zero Stage Fear',
+    durationBadge: '3 Years at SpeakSmart',
+    accentColor: 'from-[#1f5e5e] to-[#3dabab]',
+    image: '/assets/testimonials/parent_01_cropped.jpg',
+    location: 'Kolkata'
+  },
+  {
+    id: 'pt-02',
+    parentRole: 'Verified Parent Review',
+    cohortContext: 'St. Xavier’s · Joined in Class 7',
+    programEnrolled: 'SpeakSmart Teen Communicators',
+    focusTheme: 'Overcoming Shyness & Exam Readiness',
+    quote: 'When my son joined in Class 7, he was very introverted. After joining SpeakSmart, we have seen a drastic, joyful transformation in his growth—he is no longer shy, thrives in exam prep, and we couldn’t be happier.',
+    outcomeMetric: 'Introvert to Confident Orator · Exam-Ready',
+    durationBadge: 'Class 7 Cohort',
+    accentColor: 'from-blue-600 to-indigo-600',
+    image: '/assets/testimonials/parent_02_cropped.jpg',
+    location: 'Kolkata'
+  },
+  {
+    id: 'pt-03',
+    parentRole: 'Verified Parent Review',
+    cohortContext: '1-Year Journey · SpeakSmart Kolkata',
+    programEnrolled: 'SpeakSmart Junior Communicators',
+    focusTheme: 'Constructive Parent Feedback & Active Participation',
+    quote: 'My daughter has been at SpeakSmart for a year and genuinely enjoys every class. The constructive, regular feedback on how our child is performing gives parents a real edge—she has become far more extroverted and participates actively.',
+    outcomeMetric: 'Active Classroom Voice & Confident Participation',
+    durationBadge: '1 Year at SpeakSmart',
+    accentColor: 'from-amber-600 to-orange-600',
+    image: '/assets/testimonials/parent_03_cropped.jpg',
+    location: 'Kolkata'
+  },
+  {
+    id: 'pt-04',
+    parentRole: 'Verified Parent Review',
+    cohortContext: '6-Month Transformation · Kolkata Campus',
+    programEnrolled: 'SpeakSmart Junior Communicators',
+    focusTheme: 'Diction, Clarity & Crisp Public Expression',
+    quote: 'In just five to six months, there has been a massive change in my daughter. Her diction, clarity, and the crispness with which she expresses herself in public are remarkable—I encourage every parent to experience this.',
+    outcomeMetric: 'Markedly Sharper Diction & Public Clarity',
+    durationBadge: '6-Month Journey',
+    accentColor: 'from-emerald-600 to-teal-600',
+    image: '/assets/testimonials/parent_04_cropped.jpg',
+    location: 'Kolkata'
+  },
+  {
+    id: 'pt-05',
+    parentRole: 'Verified Parent Review',
+    cohortContext: '2 Years at SpeakSmart · Kolkata',
+    programEnrolled: 'SpeakSmart Junior Communicators',
+    focusTheme: 'Vocal Clarity, Body Language & General Awareness',
+    quote: 'Over the past two years, my son has become far more confident and expressive in public spaces. His knowledge across topics has grown, his vocals are much clearer, and SpeakSmart is truly doing wonders helping kids speak confidently.',
+    outcomeMetric: 'Broader Knowledge & Expressive Body Language',
+    durationBadge: '2 Years at SpeakSmart',
+    accentColor: 'from-teal-600 to-cyan-600',
+    image: '/assets/testimonials/parent_05_cropped.jpg',
+    location: 'Kolkata'
+  },
+  {
+    id: 'pt-06',
+    parentRole: 'Verified Parent Review',
+    cohortContext: '1.5 Years at SpeakSmart · Kolkata',
+    programEnrolled: 'SpeakSmart Junior Communicators',
+    focusTheme: 'Conquering Stage Fear with Supportive Mentors',
+    quote: 'Before joining SpeakSmart, my daughter was so quiet she would hesitate even when asked her name. Today she is completely fearless on stage—her teachers Sreela Ma’am and Vishakha Ma’am are extraordinarily supportive.',
+    outcomeMetric: 'From Hesitant Speaker to Fearless Stage Presence',
+    durationBadge: '1.5 Years at SpeakSmart',
+    accentColor: 'from-rose-600 to-pink-600',
+    image: '/assets/testimonials/parent_06_cropped.jpg',
+    location: 'Kolkata'
+  },
+  {
+    id: 'pt-07',
+    parentRole: 'Verified Parent Review',
+    cohortContext: '“In The Spotlight” Showcase · Kolkata',
+    programEnrolled: 'SpeakSmart Junior Communicators',
+    focusTheme: 'Outspoken Confidence & Spotlight Recognition',
+    quote: 'My daughter has been at SpeakSmart for one and a half years, and she has become remarkably confident and outspoken. Go Smartians!',
+    outcomeMetric: 'Confident, Outspoken Spotlight Communicator',
+    durationBadge: '1.5 Years at SpeakSmart',
+    accentColor: 'from-slate-700 to-teal-700',
+    image: '/assets/testimonials/parent_07_cropped.jpg',
+    location: 'Kolkata'
+  },
+  {
+    id: 'pt-08',
+    parentRole: 'Verified Parent Review',
+    cohortContext: 'Debate & JAM Formats · Kolkata',
+    programEnrolled: 'SpeakSmart Teen Communicators',
+    focusTheme: 'Instilling Confidence via Debating & JAM',
+    quote: 'If I had to sum up SpeakSmart, it is simply “instilling confidence.” I love how they introduce diverse communication formats like debating and JAM—I wholeheartedly recommend becoming a Smartian!',
+    outcomeMetric: 'Mastered Multi-Format Debate & JAM Speaking',
+    durationBadge: '1 Year at SpeakSmart',
+    accentColor: 'from-emerald-600 to-green-700',
+    image: '/assets/testimonials/parent_08_cropped.jpg',
+    location: 'Kolkata'
+  },
+  {
+    id: 'pt-09',
+    parentRole: 'Verified Parent Review',
+    cohortContext: 'Thursday Cohort · Kolkata Campus',
+    programEnrolled: 'SpeakSmart Junior Communicators',
+    focusTheme: 'Consistent Weekly Growth & Positive Outcomes',
+    quote: 'My son has been in SpeakSmart for almost a year, and seeing the results in him has been purely positive. We are thrilled with his progress and happily recommend SpeakSmart to any parent.',
+    outcomeMetric: 'Noticeable Everyday Confidence & Poise',
+    durationBadge: 'Thursday Batch · 1 Year',
+    accentColor: 'from-sky-600 to-blue-700',
+    image: '/assets/testimonials/parent_09_cropped.jpg',
+    location: 'Kolkata'
+  },
+  {
+    id: 'pt-10',
+    parentRole: 'Verified Parent Review',
+    cohortContext: '4-Year Journey · Trinity & Rhetoric Track',
+    programEnrolled: 'SpeakSmart Teen Communicators',
+    focusTheme: 'Lifelong Vocabulary & Career-Ready Communication',
+    quote: 'My daughter has been at SpeakSmart for four years, and her journey has only grown upwards. Her vocabulary and public speaking confidence have blossomed—SpeakSmart gives young learners a skill needed for every career.',
+    outcomeMetric: '4-Year Upward Trajectory in Vocabulary & Rhetoric',
+    durationBadge: '4 Years at SpeakSmart',
+    accentColor: 'from-amber-600 to-yellow-600',
+    image: '/assets/testimonials/parent_10_cropped.jpg',
+    location: 'Kolkata'
+  },
+  {
+    id: 'pt-11',
+    parentRole: 'Verified Parent Review',
+    cohortContext: '3-Year Journey · Kolkata Campus',
+    programEnrolled: 'SpeakSmart Teen Communicators',
+    focusTheme: 'Authentic Voice & Language Transformation',
+    quote: 'I have seen a drastic sea change in my daughter over three years—her language and confidence are amazing, a full 10 out of 10. SpeakSmart empowers children to be themselves and speak to the world freely.',
+    outcomeMetric: '10/10 Growth in Language Fluency & Self-Belief',
+    durationBadge: '3 Years at SpeakSmart',
+    accentColor: 'from-violet-600 to-purple-700',
+    image: '/assets/testimonials/parent_11_cropped.jpg',
+    location: 'Kolkata'
+  },
+  {
+    id: 'pt-12',
+    parentRole: 'Verified Parent Review',
+    cohortContext: 'St. Xavier’s Collegiate School · Kolkata',
+    programEnrolled: 'SpeakSmart Teen Communicators',
+    focusTheme: 'Gesture, Posture & Persuasive Negotiation',
+    quote: 'SpeakSmart has developed my son’s speaking attitude, gestures, posture, and ability to express thoughts in his own words across different formats. Even his negotiation and reasoning skills continue to grow here.',
+    outcomeMetric: 'Stronger Stage Posture, Reasoning & Articulation',
+    durationBadge: 'Teen Rhetoric Track',
+    accentColor: 'from-indigo-600 to-blue-700',
+    image: '/assets/testimonials/parent_12_cropped.jpg',
+    location: 'Kolkata'
+  },
+  {
+    id: 'pt-13',
+    parentRole: 'Verified Parent Review',
+    cohortContext: 'Trinity & Orato Exam Track · Kolkata',
+    programEnrolled: 'Trinity College London & Orato Track',
+    focusTheme: 'Global Certification & Everyday Stage Technique',
+    quote: 'SpeakSmart is not only fun and engaging—it equips children with real techniques for both stage delivery and everyday communication. Their affiliation with Orato and Trinity gives students a truly solid credential.',
+    outcomeMetric: 'Practical Stage Craft & Trinity/Orato Preparation',
+    durationBadge: 'Trinity & Orato Track',
+    accentColor: 'from-cyan-600 to-teal-700',
+    image: '/assets/testimonials/parent_13_cropped.jpg',
+    location: 'Kolkata'
+  },
+  {
+    id: 'pt-14',
+    parentRole: 'Verified Parent Review',
+    cohortContext: 'Elocution & Trinity Assessment · Kolkata',
+    programEnrolled: 'SpeakSmart Junior Communicators',
+    focusTheme: 'Elocution, Voice Style & Stage Command',
+    quote: 'SpeakSmart is a forum where my daughter has learned so much—from elocution to commanding a stage completely without fear. Her progress, speaking style, and clarity have grown tremendously.',
+    outcomeMetric: 'Fearless Stage Command & Refined Speaking Style',
+    durationBadge: 'Trinity Exam Track',
+    accentColor: 'from-emerald-600 to-teal-700',
+    image: '/assets/testimonials/parent_14_cropped.jpg',
+    location: 'Kolkata'
+  },
+  {
+    id: 'pt-15',
+    parentRole: 'Verified Parent Review',
+    cohortContext: 'Debate & Vocabulary Cohort · Kolkata',
+    programEnrolled: 'SpeakSmart Teen Communicators',
+    focusTheme: 'Guided Discussion, Debate & Vocabulary',
+    quote: 'My daughter simply loves SpeakSmart—it has taken away her stage fright, sparked a love for debating, and improved her vocabulary tremendously. The teachers guide every discussion and bring out each child’s individual thought.',
+    outcomeMetric: 'Passionate Debater with Expanded Vocabulary',
+    durationBadge: 'Debate & Rhetoric Track',
+    accentColor: 'from-blue-600 to-cyan-600',
+    image: '/assets/testimonials/parent_15_cropped.jpg',
+    location: 'Kolkata'
+  }
+];
 
 export const RULES_AND_REGULATIONS: RuleCategory[] = [
   {

@@ -117,19 +117,19 @@ export default function App() {
       {currentView !== 'home' && (
         <div className={`relative overflow-hidden border-b transition-colors duration-500 ${
           currentView === 'speaksmart'
-            ? 'bg-gradient-to-r from-[#06181b] via-[#0b292e] to-[#061416] text-white border-[#3dabab]/40 shadow-xl'
+            ? 'bg-gradient-to-r from-[#06181b] via-[#0b292e] to-[#061416] text-white border-[#3dabab]/30'
             : currentView === 'aristri'
-            ? 'bg-gradient-to-r from-[#051c1a] via-[#082d27] to-[#041614] text-white border-teal-500/40 shadow-xl'
+            ? 'bg-gradient-to-r from-[#051c1a] via-[#082d27] to-[#041614] text-white border-[#3dabab]/30'
             : currentView.includes('testimonial')
-            ? 'bg-gradient-to-r from-[#142226] via-[#1a2e33] to-[#121c1f] text-white border-amber-500/40 shadow-xl'
+            ? 'bg-gradient-to-r from-[#142226] via-[#1a2e33] to-[#121c1f] text-white border-[#3dabab]/30'
             : currentView === 'updates'
-            ? 'bg-gradient-to-r from-[#0b1c24] via-[#102732] to-[#09171e] text-white border-sky-500/40 shadow-xl'
-            : 'bg-gradient-to-r from-[#0c1c19] via-[#122823] to-[#0a1714] text-white border-emerald-500/40 shadow-xl'
+            ? 'bg-gradient-to-r from-[#0b1c24] via-[#102732] to-[#09171e] text-white border-[#3dabab]/30'
+            : 'bg-gradient-to-r from-[#0c1c19] via-[#122823] to-[#0a1714] text-white border-[#3dabab]/30'
         }`}>
           {/* Ambient Lighting Orbs */}
-          <div className="absolute top-0 right-1/4 w-96 h-40 bg-gradient-to-b from-[#3dabab]/25 to-transparent rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute bottom-0 left-10 w-72 h-32 bg-teal-400/15 rounded-full blur-2xl pointer-events-none" />
-          <div className="absolute inset-0 bg-[radial-gradient(#ffffff_0.75px,transparent_0.75px)] [background-size:24px_24px] opacity-10 pointer-events-none" />
+          <div className="absolute top-0 right-1/4 w-96 h-40 bg-[#3dabab]/15 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute bottom-0 left-10 w-72 h-32 bg-teal-400/10 rounded-full blur-2xl pointer-events-none" />
+          <div className="absolute inset-0 bg-[radial-gradient(#3dabab_0.75px,transparent_0.75px)] [background-size:24px_24px] opacity-10 pointer-events-none" />
 
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 relative z-10">
             {/* Breadcrumb line */}

@@ -18,14 +18,14 @@ export const AnnouncementBar: React.FC<AnnouncementBarProps> = ({
   if (dismissed || !urgentNotice) return null;
 
   return (
-    <aside aria-label="Institute Announcements" className="bg-gradient-to-r from-[#072024] via-[#0d343a] to-[#072024] text-white border-b border-[#3dabab]/30 px-4 py-2.5 text-xs sm:text-sm shadow-xs relative overflow-hidden">
-      {/* Subtle clean teal accent line */}
-      <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#3dabab] to-transparent opacity-90" />
+    <aside aria-label="Institute Announcements" className="bg-gradient-to-r from-[#082226] via-[#0c2d33] to-[#082226] text-white border-b border-[#3dabab]/30 px-4 py-2.5 text-xs sm:text-sm shadow-xs relative overflow-hidden">
+      {/* Subtle teal sheen */}
+      <div className="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-[#3dabab] to-transparent opacity-80" />
 
       <div className="max-w-7xl mx-auto flex items-center justify-between gap-4 relative z-10">
         <div className="flex items-center gap-2.5 sm:gap-3 overflow-hidden">
-          <span className="flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#3dabab] text-white font-extrabold text-[10px] sm:text-xs uppercase tracking-wider shrink-0 shadow-xs">
-            <Bell className="w-3 h-3 text-white fill-white" />
+          <span className="flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#3dabab]/20 border border-[#3dabab]/40 text-[#4fd1d1] font-extrabold text-[10px] sm:text-xs uppercase tracking-wider shrink-0">
+            <Bell className="w-3 h-3 text-[#4fd1d1]" />
             <span>Academic Bulletin</span>
           </span>
           <button

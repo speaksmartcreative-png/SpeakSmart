@@ -25,12 +25,12 @@ export const WhatIsAristri: React.FC<WhatIsAristriProps> = ({ onOpenRegister }) 
   return (
     <section id="what-is-aristri" className="relative py-16 md:py-24 bg-gradient-to-b from-[#edf7f9]/85 via-[#f5fbfc]/80 to-[#e8f5f7]/85 dark:from-[#051316]/90 dark:via-[#081f23]/85 dark:to-[#051518]/90 text-stone-900 dark:text-stone-100 border-b border-stone-200/80 dark:border-stone-800 overflow-hidden">
       {/* Ambient background glowing elements */}
-      <div className="absolute top-10 right-10 w-[34rem] h-[34rem] bg-gradient-to-bl from-teal-400/20 via-[#3dabab]/15 to-transparent dark:from-teal-500/15 dark:via-teal-800/10 rounded-full blur-3xl pointer-events-none animate-aurora" />
-      <div className="absolute bottom-20 left-10 w-[32rem] h-[32rem] bg-gradient-to-tr from-emerald-500/15 via-[#1f5e5e]/15 to-transparent dark:from-emerald-600/15 dark:via-emerald-900/10 rounded-full blur-3xl pointer-events-none animate-float-slow" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[40rem] h-[40rem] bg-cyan-300/10 dark:bg-cyan-900/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-10 right-10 w-[34rem] h-[34rem] bg-gradient-to-bl from-[#3dabab]/20 via-emerald-200/15 to-transparent dark:from-[#3dabab]/15 rounded-full blur-3xl pointer-events-none animate-aurora" />
+      <div className="absolute bottom-20 left-10 w-[32rem] h-[32rem] bg-gradient-to-tr from-[#1f5e5e]/15 via-cyan-200/15 to-transparent dark:from-[#1f5e5e]/15 rounded-full blur-3xl pointer-events-none animate-float-slow" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[40rem] h-[40rem] bg-teal-200/15 dark:bg-teal-900/10 rounded-full blur-3xl pointer-events-none" />
 
       {/* Stage Pattern Texture */}
-      <div className="absolute inset-0 bg-stage-pattern opacity-40 dark:opacity-60 pointer-events-none" />
+      <div className="absolute inset-0 bg-stage-pattern opacity-45 dark:opacity-60 pointer-events-none" />
 
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -39,11 +39,11 @@ export const WhatIsAristri: React.FC<WhatIsAristriProps> = ({ onOpenRegister }) 
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
           <div className="max-w-3xl">
             <div className="flex flex-wrap items-center gap-2 text-xs font-semibold tracking-wider uppercase text-[#1f5e5e] dark:text-[#4fd1d1] mb-3">
-              <span className="bg-[#3dabab]/15 border border-[#3dabab]/30 px-3 py-1 rounded-full text-[#1f5e5e] dark:text-[#4fd1d1] font-mono font-bold">
+              <span className="bg-[#3dabab]/15 border border-[#3dabab]/35 px-3 py-1 rounded-full text-[#1f5e5e] dark:text-[#4fd1d1] font-mono font-bold">
                 Official Certification System
               </span>
               <span className="text-stone-400">·</span>
-              <span className="text-stone-600 dark:text-stone-400 font-mono font-bold">EXPRESS • EVOLVE • EXCEL</span>
+              <span className="text-stone-700 dark:text-stone-300 font-mono">EXPRESS • EVOLVE • EXCEL</span>
             </div>
 
             <h2 className="text-3xl sm:text-5xl font-extrabold text-stone-950 dark:text-white font-display tracking-tight leading-tight">
@@ -142,12 +142,12 @@ export const WhatIsAristri: React.FC<WhatIsAristriProps> = ({ onOpenRegister }) 
             <div className={`${activeViewMode === 'both' ? 'lg:col-span-7' : 'max-w-4xl mx-auto w-full'} space-y-6`}>
               
               {/* Section 1: What is ARISTRI™ */}
-              <div className="p-6 rounded-2xl bg-white border border-stone-200 hover:border-[#3dabab] transition-colors shadow-xs">
-                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1f5e5e] mb-3">
+              <div className="p-6 rounded-2xl bg-white dark:bg-[#0c2024]/90 border border-stone-200 dark:border-stone-800 hover:border-[#3dabab] transition-colors shadow-xs">
+                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1f5e5e] dark:text-[#4fd1d1] mb-3">
                   <Sparkles className="w-4 h-4 text-[#3dabab]" />
                   <span>What is ARISTRI™?</span>
                 </div>
-                <ul className="space-y-2.5 text-xs sm:text-sm text-stone-700">
+                <ul className="space-y-2.5 text-xs sm:text-sm text-stone-700 dark:text-stone-200">
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3dabab] shrink-0 mt-0.5" />
                     <span>A live spoken fully practical test of presentations & interactions</span>
@@ -164,38 +164,38 @@ export const WhatIsAristri: React.FC<WhatIsAristriProps> = ({ onOpenRegister }) 
               </div>
 
               {/* Section 2: Why ARISTRI™ */}
-              <div className="p-6 rounded-2xl bg-white border border-stone-200 hover:border-[#3dabab] transition-colors shadow-xs">
-                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1f5e5e] mb-3">
+              <div className="p-6 rounded-2xl bg-white dark:bg-[#0c2024]/90 border border-stone-200 dark:border-stone-800 hover:border-[#3dabab] transition-colors shadow-xs">
+                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1f5e5e] dark:text-[#4fd1d1] mb-3">
                   <ShieldCheck className="w-4 h-4 text-[#3dabab]" />
                   <span>Why ARISTRI™?</span>
                 </div>
-                <ul className="space-y-2.5 text-xs sm:text-sm text-stone-700">
+                <ul className="space-y-2.5 text-xs sm:text-sm text-stone-700 dark:text-stone-200">
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3dabab] shrink-0 mt-0.5" />
-                    <span><strong className="text-stone-900">Individual examiners</strong> assess each examinee live, on the spot</span>
+                    <span><strong className="text-stone-900 dark:text-white">Individual examiners</strong> assess each examinee live, on the spot</span>
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3dabab] shrink-0 mt-0.5" />
-                    <span><strong className="text-stone-900">Double certification</strong> from GOI (Government of India) and SpeakSmart</span>
+                    <span><strong className="text-stone-900 dark:text-white">Double certification</strong> from GOI (Government of India) and SpeakSmart</span>
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3dabab] shrink-0 mt-0.5" />
-                    <span><strong className="text-stone-900">Meaningful written feedback</strong> for every task</span>
+                    <span><strong className="text-stone-900 dark:text-white">Meaningful written feedback</strong> for every task</span>
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3dabab] shrink-0 mt-0.5" />
-                    <span><strong className="text-stone-900">Gain stronger skills</strong>, mindsets, and identities</span>
+                    <span><strong className="text-stone-900 dark:text-white">Gain stronger skills</strong>, mindsets, and identities</span>
                   </li>
                 </ul>
               </div>
 
               {/* Section 3: What Candidates Learn */}
-              <div className="p-6 rounded-2xl bg-white border border-stone-200 hover:border-[#3dabab] transition-colors shadow-xs">
-                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1f5e5e] mb-3">
+              <div className="p-6 rounded-2xl bg-white dark:bg-[#0c2024]/90 border border-stone-200 dark:border-stone-800 hover:border-[#3dabab] transition-colors shadow-xs">
+                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1f5e5e] dark:text-[#4fd1d1] mb-3">
                   <Lightbulb className="w-4 h-4 text-[#3dabab]" />
                   <span>What Candidates Learn</span>
                 </div>
-                <ul className="space-y-2.5 text-xs sm:text-sm text-stone-700">
+                <ul className="space-y-2.5 text-xs sm:text-sm text-stone-700 dark:text-stone-200">
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3dabab] shrink-0 mt-0.5" />
                     <span>Present ideas, stories, arguments, negotiations & pitching</span>
@@ -212,23 +212,23 @@ export const WhatIsAristri: React.FC<WhatIsAristriProps> = ({ onOpenRegister }) 
               </div>
 
               {/* Section 4: Who Is It For? */}
-              <div className="p-6 rounded-2xl bg-white border border-stone-200 hover:border-[#3dabab] transition-colors shadow-xs">
-                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1f5e5e] mb-3">
+              <div className="p-6 rounded-2xl bg-white dark:bg-[#0c2024]/90 border border-stone-200 dark:border-stone-800 hover:border-[#3dabab] transition-colors shadow-xs">
+                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1f5e5e] dark:text-[#4fd1d1] mb-3">
                   <Users className="w-4 h-4 text-[#3dabab]" />
                   <span>Who Is It For?</span>
                 </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-stone-700">
-                  <div className="p-3 rounded-xl bg-stone-50 border border-stone-200">
-                    <p className="font-semibold text-stone-900">• Anyone who wants to speak with confidence</p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-stone-700 dark:text-stone-200">
+                  <div className="p-3 rounded-lg bg-stone-50 dark:bg-stone-900 border border-stone-200 dark:border-stone-800">
+                    <p className="font-semibold text-stone-900 dark:text-white">• Anyone who wants to speak with confidence</p>
                   </div>
-                  <div className="p-3 rounded-xl bg-stone-50 border border-stone-200">
-                    <p className="font-semibold text-stone-900">• Thinkers who want to organise their ideas</p>
+                  <div className="p-3 rounded-lg bg-stone-50 dark:bg-stone-900 border border-stone-200 dark:border-stone-800">
+                    <p className="font-semibold text-stone-900 dark:text-white">• Thinkers who want to organise their ideas</p>
                   </div>
-                  <div className="p-3 rounded-xl bg-stone-50 border border-stone-200">
-                    <p className="font-semibold text-stone-900">• Leaders-in-the-making who want to influence and inspire</p>
+                  <div className="p-3 rounded-lg bg-stone-50 dark:bg-stone-900 border border-stone-200 dark:border-stone-800">
+                    <p className="font-semibold text-stone-900 dark:text-white">• Leaders-in-the-making who want to influence and inspire</p>
                   </div>
-                  <div className="p-3 rounded-xl bg-stone-50 border border-stone-200">
-                    <p className="font-semibold text-stone-900">• Emerging communicators ready to be heard</p>
+                  <div className="p-3 rounded-lg bg-stone-50 dark:bg-stone-900 border border-stone-200 dark:border-stone-800">
+                    <p className="font-semibold text-stone-900 dark:text-white">• Emerging communicators ready to be heard</p>
                   </div>
                 </div>
               </div>
@@ -239,61 +239,61 @@ export const WhatIsAristri: React.FC<WhatIsAristriProps> = ({ onOpenRegister }) 
         </div>
 
         {/* Section 5: Join the ARISTRI Journey (Express • Evolve • Excel) */}
-        <div className="pt-8 border-t border-stone-200 mb-16">
+        <div className="pt-8 border-t border-stone-200 dark:border-stone-800 mb-16">
           <div className="text-center max-w-2xl mx-auto mb-10">
-            <h3 className="text-2xl sm:text-3xl font-extrabold text-stone-950 font-display">
+            <h3 className="text-2xl sm:text-3xl font-extrabold text-stone-950 dark:text-white font-display">
               Join the ARISTRI Journey
             </h3>
-            <p className="text-stone-600 text-xs sm:text-sm mt-1">
+            <p className="text-stone-600 dark:text-stone-300 text-xs sm:text-sm mt-1">
               The three progressive pillars of communication excellence.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {/* Express */}
-            <div className="p-6 rounded-2xl bg-white/90 backdrop-blur-md border border-stone-200/90 hover:border-[#3dabab] hover:bg-white transition-all shadow-md hover:shadow-xl space-y-3">
-              <div className="w-12 h-12 rounded-xl bg-[#3dabab]/15 text-[#1f5e5e] flex items-center justify-center font-display text-xl font-bold border border-[#3dabab]/30 shadow-xs">
+            <div className="p-6 rounded-2xl bg-white/90 dark:bg-[#0c2024]/90 backdrop-blur-md border border-stone-200/90 dark:border-stone-800 hover:border-[#3dabab] transition-all shadow-md hover:shadow-xl space-y-3">
+              <div className="w-12 h-12 rounded-xl bg-[#3dabab]/15 text-[#1f5e5e] dark:text-[#4fd1d1] flex items-center justify-center font-display text-xl font-bold">
                 01
               </div>
-              <h4 className="text-xl font-extrabold text-stone-950 font-display">
+              <h4 className="text-xl font-extrabold text-stone-950 dark:text-white font-display">
                 Express
               </h4>
-              <p className="text-sm font-bold text-[#1f5e5e]">
+              <p className="text-sm font-bold text-[#1f5e5e] dark:text-[#4fd1d1]">
                 Share your ideas with clarity and intelligence
               </p>
-              <p className="text-xs text-stone-600 leading-relaxed">
+              <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
                 Break the barriers of hesitance. Learn to frame concepts logically, articulate thoughts crisply, and engage listeners from the first sentence.
               </p>
             </div>
 
             {/* Evolve */}
-            <div className="p-6 rounded-2xl bg-white/90 backdrop-blur-md border border-stone-200/90 hover:border-[#3dabab] hover:bg-white transition-all shadow-md hover:shadow-xl space-y-3">
-              <div className="w-12 h-12 rounded-xl bg-[#3dabab]/15 text-[#1f5e5e] flex items-center justify-center font-display text-xl font-bold border border-[#3dabab]/30 shadow-xs">
+            <div className="p-6 rounded-2xl bg-white/90 dark:bg-[#0c2024]/90 backdrop-blur-md border border-stone-200/90 dark:border-stone-800 hover:border-[#3dabab] transition-all shadow-md hover:shadow-xl space-y-3">
+              <div className="w-12 h-12 rounded-xl bg-[#3dabab]/15 text-[#1f5e5e] dark:text-[#4fd1d1] flex items-center justify-center font-display text-xl font-bold">
                 02
               </div>
-              <h4 className="text-xl font-extrabold text-stone-950 font-display">
+              <h4 className="text-xl font-extrabold text-stone-950 dark:text-white font-display">
                 Evolve
               </h4>
-              <p className="text-sm font-bold text-[#1f5e5e]">
+              <p className="text-sm font-bold text-[#1f5e5e] dark:text-[#4fd1d1]">
                 Grow with real-world speaking tasks, feedback & reflection
               </p>
-              <p className="text-xs text-stone-600 leading-relaxed">
+              <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
                 Step into live spontaneous simulations, mock negotiations, and structured presentations under live examiner critique and iterative refinement.
               </p>
             </div>
 
             {/* Excel */}
-            <div className="p-6 rounded-2xl bg-white/90 backdrop-blur-md border border-stone-200/90 hover:border-[#3dabab] hover:bg-white transition-all shadow-md hover:shadow-xl space-y-3">
-              <div className="w-12 h-12 rounded-xl bg-[#3dabab]/15 text-[#1f5e5e] flex items-center justify-center font-display text-xl font-bold border border-[#3dabab]/30 shadow-xs">
+            <div className="p-6 rounded-2xl bg-white/90 dark:bg-[#0c2024]/90 backdrop-blur-md border border-stone-200/90 dark:border-stone-800 hover:border-[#3dabab] transition-all shadow-md hover:shadow-xl space-y-3">
+              <div className="w-12 h-12 rounded-xl bg-[#3dabab]/15 text-[#1f5e5e] dark:text-[#4fd1d1] flex items-center justify-center font-display text-xl font-bold">
                 03
               </div>
-              <h4 className="text-xl font-extrabold text-stone-950 font-display">
+              <h4 className="text-xl font-extrabold text-stone-950 dark:text-white font-display">
                 Excel
               </h4>
-              <p className="text-sm font-bold text-[#1f5e5e]">
+              <p className="text-sm font-bold text-[#1f5e5e] dark:text-[#4fd1d1]">
                 Master persuasion, presence, leadership, and listening
               </p>
-              <p className="text-xs text-stone-600 leading-relaxed">
+              <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
                 Attain authoritative executive presence. Command rooms, influence peer perspectives, synthesize complex rebuttals, and lead dialogues.
               </p>
             </div>
@@ -301,24 +301,24 @@ export const WhatIsAristri: React.FC<WhatIsAristriProps> = ({ onOpenRegister }) 
         </div>
 
         {/* Central Quote & Founder Recognition */}
-        <div className="p-8 sm:p-10 rounded-2xl bg-gradient-to-r from-[#ebf7f7] via-white to-[#ebf7f7] border border-[#3dabab]/40 text-center space-y-6 shadow-sm relative">
+        <div className="p-8 sm:p-10 rounded-2xl bg-gradient-to-r from-[#ebf7f7] via-white to-[#ebf7f7] dark:from-[#0c262a] dark:via-[#091f23] dark:to-[#0c262a] border border-[#3dabab]/40 text-center space-y-6">
           <div className="max-w-3xl mx-auto space-y-3">
-            <span className="text-xs font-mono font-bold uppercase tracking-widest text-[#1f5e5e]">
+            <span className="text-xs font-mono font-bold uppercase tracking-widest text-[#1f5e5e] dark:text-[#4fd1d1]">
               Official Philosophy
             </span>
-            <blockquote className="text-lg sm:text-2xl font-extrabold text-stone-950 font-display leading-snug">
+            <blockquote className="text-lg sm:text-2xl font-extrabold text-stone-950 dark:text-white font-display leading-snug">
               &ldquo;Effective communication is a skill that powers every part of your life. ARISTRI is designed to test and build intelligent communication in action&rdquo;
             </blockquote>
           </div>
 
           <div className="pt-4 border-t border-[#3dabab]/20 max-w-md mx-auto">
-            <p className="text-xs font-bold uppercase tracking-wider text-stone-500">
+            <p className="text-xs font-bold uppercase tracking-wider text-stone-500 dark:text-stone-400">
               Conceived and Copyrighted by
             </p>
-            <p className="text-base font-bold text-[#1f5e5e] mt-0.5">
+            <p className="text-base font-bold text-[#1f5e5e] dark:text-[#4fd1d1] mt-0.5">
               Sreela Mitra
             </p>
-            <p className="text-xs text-stone-600">
+            <p className="text-xs text-stone-600 dark:text-stone-300">
               Educator · Entrepreneur · Visionary
             </p>
           </div>
@@ -328,7 +328,7 @@ export const WhatIsAristri: React.FC<WhatIsAristriProps> = ({ onOpenRegister }) 
               href="https://forms.gle/amSFYJ7xTY1oi97u8"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-8 py-3.5 text-sm font-bold text-white bg-[#3dabab] hover:bg-[#329696] active:scale-[0.98] rounded-md transition-all shadow-md hover:shadow-[#3dabab]/20 cursor-pointer inline-flex items-center gap-2"
+              className="px-8 py-3.5 text-sm font-bold text-white bg-[#3dabab] hover:bg-[#329696] active:scale-[0.98] rounded-md transition-all shadow-sm cursor-pointer inline-flex items-center gap-2"
             >
               <span>Register for ARISTRI™ Examination</span>
               <ArrowRight className="w-4 h-4" />
@@ -336,7 +336,7 @@ export const WhatIsAristri: React.FC<WhatIsAristriProps> = ({ onOpenRegister }) 
 
             <button
               onClick={() => setShowFullResolutionModal(true)}
-              className="px-6 py-3.5 text-sm font-bold text-stone-800 bg-white hover:bg-stone-50 border border-stone-300 hover:border-[#3dabab] rounded-md transition-colors cursor-pointer inline-flex items-center gap-2 shadow-xs"
+              className="px-6 py-3.5 text-sm font-bold text-stone-800 dark:text-stone-100 bg-white dark:bg-stone-900 hover:bg-stone-50 dark:hover:bg-stone-800 border border-stone-300 dark:border-stone-700 hover:border-[#3dabab] rounded-md transition-colors cursor-pointer inline-flex items-center gap-2 shadow-xs"
             >
               <ZoomIn className="w-4 h-4 text-[#3dabab]" />
               <span>Open High-Resolution Poster</span>
